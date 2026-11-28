@@ -1,66 +1,46 @@
 [
   {
-    "matchId": "espn-401910048",
-    "title": "Chicago Bulls vs Indiana Pacers",
+    "matchId": "espn-401910050",
+    "title": "Houston Rockets vs Philadelphia 76ers",
     "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1795914000000,
+    "date": 1795915800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Chicago Bulls",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+        "name": "Houston Rockets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
         "color": ""
       },
       "away": {
-        "name": "Indiana Pacers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+        "name": "Philadelphia 76ers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-11-28/ind-chi/playlist.m3u8?tk=tC_3HhfE7K_qeQMCXqHw8A&e=1795924922|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-11-28/phi-hou/playlist.m3u8?tk=m3nvK-6Fu2YCSjEKZbnlog&e=1795948147|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910057",
-    "title": "Toronto Raptors vs Denver Nuggets",
+    "matchId": "espn-401910060",
+    "title": "Sacramento Kings vs Minnesota Timberwolves",
     "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1795993200000,
+    "date": 1796004000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Toronto Raptors",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+        "name": "Sacramento Kings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
         "color": ""
       },
       "away": {
-        "name": "Denver Nuggets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "name": "Minnesota Timberwolves",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-11-29/den-tor/playlist.m3u8?tk=tJ6iLgFtye9Z1Tvb54opXA&e=1795924929|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-el-E2026-150",
-    "title": "Olympiacos vs LDLC ASVEL",
-    "league": "EuroLeague",
-    "category": "basketball",
-    "date": 1796411700000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Olympiacos Piraeus",
-        "badge": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png"
-      },
-      "away": {
-        "name": "LDLC ASVEL Villeurbanne",
-        "badge": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png"
-      }
-    },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-11-29/min-sac/playlist.m3u8?tk=ohSUfD901po6-ylHbG89LQ&e=1795948153|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]
