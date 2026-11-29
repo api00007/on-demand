@@ -1,64 +1,20 @@
 [
   {
-    "matchId": "tsdb-2596903",
-    "title": "Santa Cruz Warriors vs Valley Suns",
-    "league": "NBA G League",
-    "category": "basketball",
-    "date": 1795921200000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Santa Cruz Warriors",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8lwky91574003946.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Valley Suns",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/04d5361725021178.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401910054",
-    "title": "Cleveland Cavaliers vs Miami Heat",
-    "league": "National Basketball Association",
-    "category": "basketball",
-    "date": 1795984200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Cleveland Cavaliers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Miami Heat",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-11-29/mia-cle/playlist.m3u8?tk=ahEuFyei1u6ijfpEoqPM7Q&e=1795966492|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2621411",
-    "title": "Kennesaw State vs Florida A and M",
+    "matchId": "tsdb-2621385",
+    "title": "USC Upstate vs West Georgia",
     "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1796083200000,
+    "date": 1795978800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Kennesaw State",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/1ls79b1583328336.png",
+        "name": "USC Upstate",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/89vxdz1587324836.png",
         "color": ""
       },
       "away": {
-        "name": "Florida A and M",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/we6f6c1581953697.png",
+        "name": "West Georgia",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/f263501767959021.png",
         "color": ""
       }
     },
@@ -66,25 +22,47 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401912973",
-    "title": "Northwestern State Lady Demons vs LSU Tigers",
-    "league": "NCAA Women's Basketball",
+    "matchId": "espn-401910057",
+    "title": "Toronto Raptors vs Denver Nuggets",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1796587200000,
+    "date": 1795993200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Northwestern State Lady Demons",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png",
+        "name": "Toronto Raptors",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
         "color": ""
       },
       "away": {
-        "name": "LSU Tigers",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+        "name": "Denver Nuggets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
         "color": ""
       }
     },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-11-29/den-tor/playlist.m3u8?tk=lgo1JKQggjIeBZA-MIf-EA&e=1796000543|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401910067",
+    "title": "Sacramento Kings vs New Orleans Pelicans",
+    "league": "National Basketball Association",
+    "category": "basketball",
+    "date": 1796094000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Sacramento Kings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "color": ""
+      },
+      "away": {
+        "name": "New Orleans Pelicans",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-11-30/no-sac/playlist.m3u8?tk=KzUGlBK7BoHLUYRRza1dZA&e=1796000549|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]
