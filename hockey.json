@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "matchId": "espn-401892824",
+    "title": "Boston Bruins vs Vancouver Canucks",
+    "league": "National Hockey League",
+    "category": "hockey",
+    "date": 1795989600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Boston Bruins",
+        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Vancouver Canucks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nhl/2026-11-29/van-bos/playlist.m3u8?tk=2c3mv-fS9bOdO-EahmyiNQ&e=1796030200|Referer=https://ondemand.st",
+    "sdUrl": ""
+  }
+]
