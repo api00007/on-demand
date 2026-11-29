@@ -1,46 +1,90 @@
 [
   {
-    "matchId": "espn-401910050",
-    "title": "Houston Rockets vs Philadelphia 76ers",
-    "league": "National Basketball Association",
+    "matchId": "tsdb-2596903",
+    "title": "Santa Cruz Warriors vs Valley Suns",
+    "league": "NBA G League",
     "category": "basketball",
-    "date": 1795915800000,
-    "status": "upcoming",
+    "date": 1795921200000,
+    "status": "live",
     "teams": {
       "home": {
-        "name": "Houston Rockets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+        "name": "Santa Cruz Warriors",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8lwky91574003946.png",
         "color": ""
       },
       "away": {
-        "name": "Philadelphia 76ers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+        "name": "Valley Suns",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/04d5361725021178.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-11-28/phi-hou/playlist.m3u8?tk=m3nvK-6Fu2YCSjEKZbnlog&e=1795948147|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910060",
-    "title": "Sacramento Kings vs Minnesota Timberwolves",
+    "matchId": "espn-401910054",
+    "title": "Cleveland Cavaliers vs Miami Heat",
     "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1796004000000,
+    "date": 1795984200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Sacramento Kings",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "name": "Cleveland Cavaliers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
         "color": ""
       },
       "away": {
-        "name": "Minnesota Timberwolves",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+        "name": "Miami Heat",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-11-29/min-sac/playlist.m3u8?tk=ohSUfD901po6-ylHbG89LQ&e=1795948153|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-11-29/mia-cle/playlist.m3u8?tk=ahEuFyei1u6ijfpEoqPM7Q&e=1795966492|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2621411",
+    "title": "Kennesaw State vs Florida A and M",
+    "league": "NCAA Division I Basketball Mens",
+    "category": "basketball",
+    "date": 1796083200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Kennesaw State",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/1ls79b1583328336.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Florida A and M",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/we6f6c1581953697.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401912973",
+    "title": "Northwestern State Lady Demons vs LSU Tigers",
+    "league": "NCAA Women's Basketball",
+    "category": "basketball",
+    "date": 1796587200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Northwestern State Lady Demons",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png",
+        "color": ""
+      },
+      "away": {
+        "name": "LSU Tigers",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
     "sdUrl": ""
   }
 ]
