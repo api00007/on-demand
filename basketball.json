@@ -1,68 +1,44 @@
 [
   {
-    "matchId": "tsdb-2621385",
-    "title": "USC Upstate vs West Georgia",
-    "league": "NCAA Division I Basketball Mens",
+    "matchId": "espn-401910064",
+    "title": "Houston Rockets vs Los Angeles Lakers",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1795978800000,
-    "status": "live",
+    "date": 1796085000000,
+    "status": "upcoming",
     "teams": {
       "home": {
-        "name": "USC Upstate",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/89vxdz1587324836.png",
+        "name": "Houston Rockets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
         "color": ""
       },
       "away": {
-        "name": "West Georgia",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/f263501767959021.png",
+        "name": "Los Angeles Lakers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
         "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-11-30/lal-hou/playlist.m3u8?tk=1L6fbZGQtnBjttPc00XG9g&e=1796051585|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-148",
+    "title": "Baskonia vs Maccabi",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1796328000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Kosner Baskonia Vitoria-Gasteiz",
+        "badge": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png"
+      },
+      "away": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
       }
     },
     "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401910058",
-    "title": "Portland Trail Blazers vs New Orleans Pelicans",
-    "league": "National Basketball Association",
-    "category": "basketball",
-    "date": 1795993200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Portland Trail Blazers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "color": ""
-      },
-      "away": {
-        "name": "New Orleans Pelicans",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-11-29/no-por/playlist.m3u8?tk=SIfu39ky_K7E0f832ziRPA&e=1796030182|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401910067",
-    "title": "Sacramento Kings vs New Orleans Pelicans",
-    "league": "National Basketball Association",
-    "category": "basketball",
-    "date": 1796094000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Sacramento Kings",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-        "color": ""
-      },
-      "away": {
-        "name": "New Orleans Pelicans",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-11-30/no-sac/playlist.m3u8?tk=rhHRlgQDDCak91VLF6UuAQ&e=1796030187|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]
