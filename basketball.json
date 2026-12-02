@@ -1,63 +1,129 @@
 [
   {
-    "matchId": "espn-401910069",
-    "title": "Philadelphia 76ers vs Memphis Grizzlies",
-    "league": "National Basketball Association",
+    "matchId": "espn-401906854",
+    "title": "Tennessee Volunteers vs Florida State Seminoles",
+    "league": "NCAA Men's Basketball",
     "category": "basketball",
     "date": 1796169600000,
-    "status": "upcoming",
+    "status": "live",
     "teams": {
       "home": {
-        "name": "Philadelphia 76ers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+        "name": "Tennessee Volunteers",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
         "color": ""
       },
       "away": {
-        "name": "Memphis Grizzlies",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "name": "Florida State Seminoles",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-01/mem-phi/playlist.m3u8?tk=n7NfmHOTc6KMSt09YctI4g&e=1796146952|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-01/fsu-tenn/playlist.m3u8?tk=wPg5bckamybudFJkOrQn9g&e=1796218422|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401906870",
-    "title": "Louisville Cardinals vs Texas Longhorns",
+    "matchId": "espn-401909744",
+    "title": "Arizona Wildcats vs LSU New Orleans Privateers",
     "league": "NCAA Men's Basketball",
     "category": "basketball",
     "date": 1796176800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Louisville Cardinals",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+        "name": "Arizona Wildcats",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
         "color": ""
       },
       "away": {
-        "name": "Texas Longhorns",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+        "name": "LSU New Orleans Privateers",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2443.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-01/tex-lou/playlist.m3u8?tk=AD5Hh3y0gASHaWsZYIM5mA&e=1796146957|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-01/nola-ariz/playlist.m3u8?tk=-HqXi51LJs2iuSbiMsU5eQ&e=1796218428|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-144",
-    "title": "Fenerbahce vs Crvena Zvezda",
-    "league": "EuroLeague",
+    "matchId": "espn-401911742",
+    "title": "UConn Huskies vs UNLV Lady Rebels",
+    "league": "NCAA Women's Basketball",
     "category": "basketball",
-    "date": 1796319900000,
+    "date": 1796254200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Fenerbahce Tarfin Istanbul",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png"
+        "name": "UConn Huskies",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+        "color": ""
       },
       "away": {
-        "name": "Crvena Zvezda Meridianbet Belgrade",
-        "badge": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png"
+        "name": "UNLV Lady Rebels",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401910082",
+    "title": "Oklahoma City Thunder vs Brooklyn Nets",
+    "league": "National Basketball Association",
+    "category": "basketball",
+    "date": 1796259600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Oklahoma City Thunder",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Brooklyn Nets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-02/bkn-okc/playlist.m3u8?tk=gf6rVrmna5Zqwo0NtfUOuQ&e=1796218440|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2610997",
+    "title": "Elitzur Ramla vs Universitatea Cluj-Napoca Women",
+    "league": "EuroCup Women",
+    "category": "basketball",
+    "date": 1796311800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Elitzur Ramla",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/3z3ftf1758189110.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Universitatea Cluj-Napoca Women",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/umiret1746289674.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-147",
+    "title": "Zalgiris vs Dubai",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1796407200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Zalgiris Kaunas",
+        "badge": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png"
+      },
+      "away": {
+        "name": "Dubai Basketball",
+        "badge": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png"
       }
     },
     "hlsUrl": "",
