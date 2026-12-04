@@ -1,85 +1,61 @@
 [
   {
-    "matchId": "espn-401910079",
-    "title": "Dallas Mavericks vs Orlando Magic",
-    "league": "National Basketball Association",
+    "matchId": "espn-401916292",
+    "title": "Indiana Hoosiers vs Western Illinois Leathernecks",
+    "league": "NCAA Men's Basketball",
     "category": "basketball",
-    "date": 1796259600000,
-    "status": "upcoming",
+    "date": 1796338800000,
+    "status": "live",
     "teams": {
       "home": {
-        "name": "Dallas Mavericks",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+        "name": "Indiana Hoosiers",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
         "color": ""
       },
       "away": {
-        "name": "Orlando Magic",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "name": "Western Illinois Leathernecks",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-02/orl-dal/playlist.m3u8?tk=nYyqXQ_APJB-FigQvdUStA&e=1796299228|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-03/wiu-iu/playlist.m3u8?tk=Jy2-nSoOzGKnsKmctzLZww&e=1796388998|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401875304",
-    "title": "Brisbane Bullets vs Perth Wildcats",
-    "league": "National Basketball League",
-    "category": "basketball",
-    "date": 1796288400000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Brisbane Bullets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Perth Wildcats",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nbl/2026-12-03/bri-per/playlist.m3u8?tk=WFMtf4oixtSOT21QQ7Qnmg&e=1796299234|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-el-E2026-141",
-    "title": "Hapoel TLV vs Milan",
+    "matchId": "mm-el-E2026-150",
+    "title": "Olympiacos vs LDLC ASVEL",
     "league": "EuroLeague",
     "category": "basketball",
-    "date": 1796323500000,
+    "date": 1796411700000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Hapoel IBI Tel Aviv",
-        "badge": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png"
+        "name": "Olympiacos Piraeus",
+        "badge": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png"
       },
       "away": {
-        "name": "Armani Olimpia Milan",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png"
+        "name": "LDLC ASVEL Villeurbanne",
+        "badge": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401921884",
-    "title": "Penn State Nittany Lions vs Nebraska Cornhuskers",
-    "league": "NCAA Men's Basketball",
+    "matchId": "mm-el-E2026-159",
+    "title": "Partizan vs FC Barcelona",
+    "league": "EuroLeague",
     "category": "basketball",
-    "date": 1796778000000,
+    "date": 1797018300000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Penn State Nittany Lions",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-        "color": ""
+        "name": "Partizan Mozzart Bet Belgrade",
+        "badge": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png"
       },
       "away": {
-        "name": "Nebraska Cornhuskers",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-        "color": ""
+        "name": "FC Barcelona",
+        "badge": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png"
       }
     },
     "hlsUrl": "",
