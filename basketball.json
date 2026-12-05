@@ -1,86 +1,42 @@
 [
   {
-    "matchId": "tsdb-2583872",
-    "title": "CO Basket vs Büyükçekmece Basketbol",
-    "league": "Turkish Basketball First League",
-    "category": "basketball",
-    "date": 1796477400000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "CO Basket",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/wi04dv1757582930.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Büyükçekmece Basketbol",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/t2tekl1521143144.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2599317",
-    "title": "Boulazac Basket Dordogne vs SLUC Nancy Basket",
-    "league": "French LNB",
-    "category": "basketball",
-    "date": 1796491800000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Boulazac Basket Dordogne",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/68tu9p1570976593.png",
-        "color": ""
-      },
-      "away": {
-        "name": "SLUC Nancy Basket",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/6zbuwh1666897360.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401920738",
-    "title": "BYU Cougars vs Northwestern Wildcats",
+    "matchId": "espn-401918951",
+    "title": "Michigan Wolverines vs Louisville Cardinals",
     "league": "NCAA Men's Basketball",
     "category": "basketball",
-    "date": 1796504400000,
+    "date": 1796490000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "BYU Cougars",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+        "name": "Michigan Wolverines",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
         "color": ""
       },
       "away": {
-        "name": "Northwestern Wildcats",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+        "name": "Louisville Cardinals",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-05/nu-byu/playlist.m3u8?tk=3ZJ-ozW2yd0LpTWzM-hPFg&e=1796484423|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-05/lou-mich/playlist.m3u8?tk=f_6K4nojRviBimRqH-0MMg&e=1796519019|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "tsdb-2595943",
-    "title": "Southern Utah vs Weber State",
+    "matchId": "tsdb-2621500",
+    "title": "Notre Dame vs TCU",
     "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1796520600000,
+    "date": 1796497200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Southern Utah",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ijmeo31585927099.png",
+        "name": "Notre Dame",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/txjhds1589015838.png",
         "color": ""
       },
       "away": {
-        "name": "Weber State",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ajjmcr1587327235.png",
+        "name": "TCU",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/nb89zd1744393527.png",
         "color": ""
       }
     },
@@ -88,20 +44,64 @@
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-152",
-    "title": "Zalgiris vs Baskonia",
-    "league": "EuroLeague",
+    "matchId": "espn-401909452",
+    "title": "Detroit Pistons vs Boston Celtics",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1796925600000,
+    "date": 1796517000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Zalgiris Kaunas",
-        "badge": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png"
+        "name": "Detroit Pistons",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+        "color": ""
       },
       "away": {
-        "name": "Kosner Baskonia Vitoria-Gasteiz",
-        "badge": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png"
+        "name": "Boston Celtics",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-05/bos-det/playlist.m3u8?tk=TpIXDp9ZToTmqEYdSc_RKQ&e=1796519031|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401937097",
+    "title": "Utah Jazz vs Milwaukee Bucks",
+    "league": "National Basketball Association",
+    "category": "basketball",
+    "date": 1796594400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Utah Jazz",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Milwaukee Bucks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-06/mil-utah/playlist.m3u8?tk=5aVefLtMwLnZS7_F5amg0Q&e=1796519037|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-153",
+    "title": "Milan vs Bayern Munich",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1796931000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Armani Olimpia Milan",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png"
+      },
+      "away": {
+        "name": "FC Bayern Munich",
+        "badge": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png"
       }
     },
     "hlsUrl": "",
