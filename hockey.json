@@ -5,7 +5,7 @@
     "league": "National Hockey League",
     "category": "hockey",
     "date": 1796432400000,
-    "status": "upcoming",
+    "status": "live",
     "teams": {
       "home": {
         "name": "St. Louis Blues",
@@ -18,7 +18,51 @@
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nhl/2026-12-04/chi-stl/playlist.m3u8?tk=4F_AgOCHqXqUmJE5COVyCA&e=1796464363|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nhl/2026-12-04/chi-stl/playlist.m3u8?tk=GKsZTtgx5J0A902GCnnFow&e=1796484453|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401892865",
+    "title": "New York Rangers vs Colorado Avalanche",
+    "league": "National Hockey League",
+    "category": "hockey",
+    "date": 1796515200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "New York Rangers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Colorado Avalanche",
+        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401904634",
+    "title": "Lake Superior State Lakers vs Minnesota State Mavericks",
+    "league": "NCAA Men's Ice Hockey",
+    "category": "hockey",
+    "date": 1797120420000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Lake Superior State Lakers",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/285.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Minnesota State Mavericks",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2364.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
     "sdUrl": ""
   }
 ]

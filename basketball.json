@@ -1,46 +1,110 @@
 [
   {
-    "matchId": "espn-401875311",
-    "title": "Adelaide 36ers vs Tasmania JackJumpers",
-    "league": "National Basketball League",
+    "matchId": "tsdb-2583872",
+    "title": "CO Basket vs Büyükçekmece Basketbol",
+    "league": "Turkish Basketball First League",
     "category": "basketball",
-    "date": 1796459400000,
+    "date": 1796477400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Adelaide 36ers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/adl.png",
+        "name": "CO Basket",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/wi04dv1757582930.png",
         "color": ""
       },
       "away": {
-        "name": "Tasmania JackJumpers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/tas.png",
+        "name": "Büyükçekmece Basketbol",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/t2tekl1521143144.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nbl/2026-12-05/adl-tas/playlist.m3u8?tk=OEhJfscy55tH7eapW3LuBQ&e=1796464339|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401909453",
-    "title": "Portland Trail Blazers vs Memphis Grizzlies",
-    "league": "National Basketball Association",
+    "matchId": "tsdb-2599317",
+    "title": "Boulazac Basket Dordogne vs SLUC Nancy Basket",
+    "league": "French LNB",
     "category": "basketball",
-    "date": 1796526000000,
+    "date": 1796491800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Portland Trail Blazers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "name": "Boulazac Basket Dordogne",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/68tu9p1570976593.png",
         "color": ""
       },
       "away": {
-        "name": "Memphis Grizzlies",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "name": "SLUC Nancy Basket",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/6zbuwh1666897360.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-05/mem-por/playlist.m3u8?tk=RvSI3_StfkkPyOAGozqd2A&e=1796464345|Referer=https://ondemand.st",
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401920738",
+    "title": "BYU Cougars vs Northwestern Wildcats",
+    "league": "NCAA Men's Basketball",
+    "category": "basketball",
+    "date": 1796504400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "BYU Cougars",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Northwestern Wildcats",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-05/nu-byu/playlist.m3u8?tk=3ZJ-ozW2yd0LpTWzM-hPFg&e=1796484423|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2595943",
+    "title": "Southern Utah vs Weber State",
+    "league": "NCAA Division I Basketball Mens",
+    "category": "basketball",
+    "date": 1796520600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Southern Utah",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ijmeo31585927099.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Weber State",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ajjmcr1587327235.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-152",
+    "title": "Zalgiris vs Baskonia",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1796925600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Zalgiris Kaunas",
+        "badge": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png"
+      },
+      "away": {
+        "name": "Kosner Baskonia Vitoria-Gasteiz",
+        "badge": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png"
+      }
+    },
+    "hlsUrl": "",
     "sdUrl": ""
   }
 ]
