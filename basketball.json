@@ -1,107 +1,43 @@
 [
   {
-    "matchId": "espn-401918951",
-    "title": "Michigan Wolverines vs Louisville Cardinals",
-    "league": "NCAA Men's Basketball",
+    "matchId": "espn-401909453",
+    "title": "Portland Trail Blazers vs Memphis Grizzlies",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1796490000000,
+    "date": 1796526000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Michigan Wolverines",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+        "name": "Portland Trail Blazers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
         "color": ""
       },
       "away": {
-        "name": "Louisville Cardinals",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+        "name": "Memphis Grizzlies",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-05/lou-mich/playlist.m3u8?tk=f_6K4nojRviBimRqH-0MMg&e=1796519019|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-05/mem-por/playlist.m3u8?tk=X4sN0nRHgpAF_D7_kU0SJw&e=1796550419|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "tsdb-2621500",
-    "title": "Notre Dame vs TCU",
+    "matchId": "tsdb-2595979",
+    "title": "Oklahoma vs Alabama State",
     "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1796497200000,
+    "date": 1796695200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Notre Dame",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/txjhds1589015838.png",
+        "name": "Oklahoma",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8mom0n1583961135.png",
         "color": ""
       },
       "away": {
-        "name": "TCU",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/nb89zd1744393527.png",
+        "name": "Alabama State",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/f4fq8g1580996541.png",
         "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401909452",
-    "title": "Detroit Pistons vs Boston Celtics",
-    "league": "National Basketball Association",
-    "category": "basketball",
-    "date": 1796517000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Detroit Pistons",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Boston Celtics",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-05/bos-det/playlist.m3u8?tk=TpIXDp9ZToTmqEYdSc_RKQ&e=1796519031|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401937097",
-    "title": "Utah Jazz vs Milwaukee Bucks",
-    "league": "National Basketball Association",
-    "category": "basketball",
-    "date": 1796594400000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Utah Jazz",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Milwaukee Bucks",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-06/mil-utah/playlist.m3u8?tk=5aVefLtMwLnZS7_F5amg0Q&e=1796519037|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-el-E2026-153",
-    "title": "Milan vs Bayern Munich",
-    "league": "EuroLeague",
-    "category": "basketball",
-    "date": 1796931000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Armani Olimpia Milan",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png"
-      },
-      "away": {
-        "name": "FC Bayern Munich",
-        "badge": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png"
       }
     },
     "hlsUrl": "",
