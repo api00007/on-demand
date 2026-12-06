@@ -1,87 +1,63 @@
 [
   {
-    "matchId": "espn-401906776",
-    "title": "Florida Gators vs Vermont Catamounts",
-    "league": "NCAA Men's Basketball",
-    "category": "basketball",
-    "date": 1796576400000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Florida Gators",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Vermont Catamounts",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-06/uvm-fla/playlist.m3u8?tk=ZLUHP08Rv0ODKlbNT4zmCw&e=1796605186|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2596937",
-    "title": "Windy City Bulls vs Iowa Wolves",
-    "league": "NBA G League",
-    "category": "basketball",
-    "date": 1796587200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Windy City Bulls",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/isbnf51487269460.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Iowa Wolves",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0uyczv1586422339.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401937101",
-    "title": "Oklahoma City Thunder vs Los Angeles Lakers",
+    "matchId": "espn-401937099",
+    "title": "New York Knicks vs Washington Wizards",
     "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1796601600000,
+    "date": 1796598000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Oklahoma City Thunder",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+        "name": "New York Knicks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
         "color": ""
       },
       "away": {
-        "name": "Los Angeles Lakers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "name": "Washington Wizards",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-06/lal-okc/playlist.m3u8?tk=MkR1DyPsCzvnvBn_JdR7fA&e=1796605198|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-06/wsh-ny/playlist.m3u8?tk=hN-afmr8X4rhbkeZfX9_hQ&e=1796634777|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401906086",
-    "title": "Kentucky Wildcats vs Louisville Cardinals",
-    "league": "NCAA Women's Basketball",
+    "matchId": "espn-401918458",
+    "title": "Ole Miss Rebels vs William & Mary Tribe",
+    "league": "NCAA Men's Basketball",
     "category": "basketball",
-    "date": 1796868000000,
+    "date": 1796691600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Kentucky Wildcats",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+        "name": "Ole Miss Rebels",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
         "color": ""
       },
       "away": {
-        "name": "Louisville Cardinals",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+        "name": "William & Mary Tribe",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2729.png",
         "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-07/wm-miss/playlist.m3u8?tk=erC1SGlbPeI33wImVV8TtA&e=1796634783|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-158",
+    "title": "Virtus Bologna vs Maccabi",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1797017400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Virtus Bologna",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
+      },
+      "away": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
       }
     },
     "hlsUrl": "",

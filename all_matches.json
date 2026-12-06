@@ -1,386 +1,20 @@
 [
   {
-    "matchId": "mm-own-dc49e32ede",
-    "title": "Erzurum BB vs Kocaelispor",
-    "league": "Süper Lig",
-    "category": "football",
-    "date": 1796553000000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Erzurum BB",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png"
-      },
-      "away": {
-        "name": "Kocaelispor",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2487387",
-    "title": "Arda Kardzhali vs Dunav Ruse",
-    "league": "Bulgarian First League",
-    "category": "football",
-    "date": 1796553900000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Arda Kardzhali",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/cd9dbr1753610663.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Dunav Ruse",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/im8fjy1752946389.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2513032",
-    "title": "Portimonense vs Felgueiras",
-    "league": "Portuguese LigaPro",
-    "category": "football",
-    "date": 1796554800000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Portimonense",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/9ccun71593020108.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Felgueiras",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/yt6cw41720545499.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2543579",
-    "title": "Os Belenenses vs Louletano",
-    "league": "Portugal Liga 3",
-    "category": "football",
-    "date": 1796554800000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Os Belenenses",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/hj7rvw1659018898.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Louletano",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/9ucv1u1732600907.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2490339",
-    "title": "Radomiak Radom vs Raków Częstochowa",
-    "league": "Polish Ekstraklasa",
-    "category": "football",
-    "date": 1796555700000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Radomiak Radom",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/wpi1dx1698554708.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Raków Częstochowa",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/vy8paa1579458598.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-a73840d780",
-    "title": "Heerenveen vs SC Cambuur",
-    "league": "Eredivisie",
-    "category": "football",
-    "date": 1796555700000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Heerenveen",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png"
-      },
-      "away": {
-        "name": "SC Cambuur",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png"
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/eredivisie/2026-12-06/hee-cam/playlist.m3u8?tk=WzfQ-lbAOs46GnQNssHwAA&e=1796605050|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401879784",
-    "title": "Fakel Voronezh vs Rostov",
-    "league": "Russian Premier League",
-    "category": "football",
-    "date": 1796556600000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Fakel Voronezh",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21539.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Rostov",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3852.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2555146",
-    "title": "Catania vs Cavese",
-    "league": "Italian Serie C Girone C",
-    "category": "football",
-    "date": 1796556600000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Catania",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/mov8wk1677499346.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Cavese",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/2bio4v1573819229.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2556963",
-    "title": "Treviso vs Arzignano Valchiampo",
-    "league": "Italian Serie C Girone A",
-    "category": "football",
-    "date": 1796556600000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Treviso",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/kgj48o1724090110.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Arzignano Valchiampo",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/tsvbx61675352906.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-9f5e52ef9a",
-    "title": "Genoa vs Torino",
-    "league": "Serie A",
-    "category": "football",
-    "date": 1796556600000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Genoa",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
-      },
-      "away": {
-        "name": "Torino",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/seriea/2026-12-06/gen-tor/playlist.m3u8?tk=lj5b7sxpLiNSL36lMoxViA&e=1796605052|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2532823",
-    "title": "BSK Bijelo Brdo vs Segesta Sisak",
-    "league": "Croatian Druga HNL",
-    "category": "football",
-    "date": 1796557500000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "BSK Bijelo Brdo",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ix0aae1615833964.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Segesta Sisak",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/g2udaf1781839532.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2548406",
-    "title": "Al-Jeel vs Al-Anwar",
-    "league": "Saudi First Division League",
-    "category": "football",
-    "date": 1796558400000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Al-Jeel",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/le2ki41795449482.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Al-Anwar",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/npw6c41755453653.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-cec9de6d41",
-    "title": "Burnley vs Preston North End",
-    "league": "Championship",
-    "category": "football",
-    "date": 1796558400000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Burnley",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png"
-      },
-      "away": {
-        "name": "Preston North End",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401933795",
-    "title": "Salisbury FC vs Blackpool",
-    "league": "English FA Cup",
-    "category": "football",
-    "date": 1796559300000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Salisbury FC",
-        "badge": "",
-        "color": ""
-      },
-      "away": {
-        "name": "Blackpool",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401885037",
-    "title": "St. Pauli vs 1. FC Heidenheim 1846",
-    "league": "German 2. Bundesliga",
-    "category": "football",
-    "date": 1796560200000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "St. Pauli",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/270.png",
-        "color": ""
-      },
-      "away": {
-        "name": "1. FC Heidenheim 1846",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/6418.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401885035",
-    "title": "SV Darmstadt 98 vs TSV Eintracht Braunschweig",
-    "league": "German 2. Bundesliga",
-    "category": "football",
-    "date": 1796560200000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "SV Darmstadt 98",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3812.png",
-        "color": ""
-      },
-      "away": {
-        "name": "TSV Eintracht Braunschweig",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3067.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401885038",
-    "title": "VfL Wolfsburg vs 1. FC Magdeburg",
-    "league": "German 2. Bundesliga",
-    "category": "football",
-    "date": 1796560200000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "VfL Wolfsburg",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/138.png",
-        "color": ""
-      },
-      "away": {
-        "name": "1. FC Magdeburg",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/10382.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2503080",
-    "title": "UTA Arad vs Voluntari",
+    "matchId": "tsdb-2503082",
+    "title": "Petrolul Ploiești vs Universitatea Craiova",
     "league": "Romanian Liga I",
     "category": "football",
-    "date": 1796560200000,
+    "date": 1796580000000,
     "status": "live",
     "teams": {
       "home": {
-        "name": "UTA Arad",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/m310bo1638479358.png",
+        "name": "Petrolul Ploiești",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/mv8kh01656874656.png",
         "color": ""
       },
       "away": {
-        "name": "Voluntari",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ar8p2o1770089409.png",
+        "name": "Universitatea Craiova",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/1jdz2y1579793710.png",
         "color": ""
       }
     },
@@ -388,21 +22,21 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401874733",
-    "title": "FC Midtjylland vs Silkeborg IF",
-    "league": "Danish Superliga",
+    "matchId": "tsdb-2627946",
+    "title": "Grêmio vs Palmeiras",
+    "league": "Copa do Brasil",
     "category": "football",
-    "date": 1796562000000,
-    "status": "upcoming",
+    "date": 1796583600000,
+    "status": "live",
     "teams": {
       "home": {
-        "name": "FC Midtjylland",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
+        "name": "Grêmio",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/uvpwyt1473538089.png",
         "color": ""
       },
       "away": {
-        "name": "Silkeborg IF",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/607.png",
+        "name": "Palmeiras",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/vsqwqp1473538105.png",
         "color": ""
       }
     },
@@ -410,425 +44,81 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401874497",
-    "title": "FC Nordsjælland vs Lyngby Boldklub",
-    "league": "Danish Superliga",
+    "matchId": "mm-own-0aae83dc44",
+    "title": "FC Nouadhibou vs Esperance Sportive de Tunis",
+    "league": "CAF Champions League",
     "category": "football",
-    "date": 1796562000000,
-    "status": "upcoming",
+    "date": 1796583600000,
+    "status": "live",
     "teams": {
       "home": {
-        "name": "FC Nordsjælland",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
-        "color": ""
+        "name": "FC Nouadhibou",
+        "badge": ""
       },
       "away": {
-        "name": "Lyngby Boldklub",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/7860.png",
-        "color": ""
+        "name": "Esperance Sportive de Tunis",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/8377.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "tsdb-2488437",
-    "title": "Vejle vs Hobro",
-    "league": "Danish 1st Division",
+    "matchId": "mm-own-60e54127b7",
+    "title": "AC Milan vs Parma",
+    "league": "Serie A",
     "category": "football",
-    "date": 1796562000000,
-    "status": "upcoming",
+    "date": 1796586300000,
+    "status": "live",
     "teams": {
       "home": {
-        "name": "Vejle",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/fhlqev1532855346.png",
-        "color": ""
+        "name": "AC Milan",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
       },
       "away": {
-        "name": "Hobro",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/qptrxt1422407252.png",
-        "color": ""
+        "name": "Parma",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png"
       }
     },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/seriea/2026-12-06/mil-par/playlist.m3u8?tk=fIE6C_UDooePxpzum-z14Q&e=1796634676|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "tsdb-2493534",
-    "title": "Wil vs Étoile Carouge",
-    "league": "Swiss Challenge League",
-    "category": "football",
-    "date": 1796562000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Wil",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/yb0w6r1677527050.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Étoile Carouge",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/s70otc1658414620.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2493535",
-    "title": "Rapperswil-Jona vs Neuchâtel Xamax",
-    "league": "Swiss Challenge League",
-    "category": "football",
-    "date": 1796562000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Rapperswil-Jona",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/28t4bb1658414624.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Neuchâtel Xamax",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/1k54iy1654204720.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2496114",
-    "title": "Mornar vs Dečić",
-    "league": "Montenegrin First League",
-    "category": "football",
-    "date": 1796562000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Mornar",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/vvvmjo1625755743.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Dečić",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/khom7w1721284656.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2528980",
-    "title": "Muğlaspor vs Antalyaspor",
-    "league": "Turkish 1 Lig",
-    "category": "football",
-    "date": 1796562000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Muğlaspor",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/n7bx7v1731093031.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Antalyaspor",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/vqoral1601669436.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2624995",
-    "title": "Black Bulls vs USM Alger",
-    "league": "CAF Confederation Cup",
-    "category": "football",
-    "date": 1796562000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Black Bulls",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/jrrbkt1732237858.png",
-        "color": ""
-      },
-      "away": {
-        "name": "USM Alger",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2635005",
-    "title": "Örgryte vs Varberg",
-    "league": "Swedish Allsvenskan",
-    "category": "football",
-    "date": 1796562000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Örgryte",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ssprqx1473540098.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Varberg",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/qsppwu1429976928.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-7ea050f53c",
-    "title": "Osasuna vs Elche",
-    "league": "LaLiga",
-    "category": "football",
-    "date": 1796562000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Osasuna",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
-      },
-      "away": {
-        "name": "Elche",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/laliga/2026-12-06/osa-elc/playlist.m3u8?tk=JGoFxYoXy13s74WbMfuqVA&e=1796605063|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-472eb39639",
-    "title": "Besiktas vs Samsunspor",
-    "league": "Süper Lig",
-    "category": "football",
-    "date": 1796562000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Besiktas",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png"
-      },
-      "away": {
-        "name": "Samsunspor",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-36ebf17561",
-    "title": "Genclerbirligi vs Eyupspor",
-    "league": "Süper Lig",
-    "category": "football",
-    "date": 1796562000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Genclerbirligi",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png"
-      },
-      "away": {
-        "name": "Eyupspor",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-cf84a13dba",
-    "title": "Kalamata vs Levadiakos",
-    "league": "Greek Super League",
-    "category": "football",
-    "date": 1796562000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Kalamata",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/132429.png"
-      },
-      "away": {
-        "name": "Levadiakos",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/5276.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2487385",
-    "title": "Lokomotiv Plovdiv vs Levski Sofia",
-    "league": "Bulgarian First League",
-    "category": "football",
-    "date": 1796562900000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Lokomotiv Plovdiv",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/6gblh81639568003.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Levski Sofia",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/9krgx71781149189.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2498414",
-    "title": "Zalaegerszeg vs Győri ETO",
-    "league": "Hungarian NB I",
-    "category": "football",
-    "date": 1796562900000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Zalaegerszeg",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/nvno281579728587.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Győri ETO",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/mk29081781160208.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401843501",
-    "title": "Sarpsborg FK vs SK Brann",
-    "league": "Norwegian Eliteserien",
-    "category": "football",
-    "date": 1796563800000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Sarpsborg FK",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/5002.png",
-        "color": ""
-      },
-      "away": {
-        "name": "SK Brann",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-2a5e0be74b",
-    "title": "Go Ahead Eagles vs FC Twente",
-    "league": "Eredivisie",
-    "category": "football",
-    "date": 1796563800000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Go Ahead Eagles",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png"
-      },
-      "away": {
-        "name": "FC Twente",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png"
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/eredivisie/2026-12-06/gae-twe/playlist.m3u8?tk=apmc37zRTw6ONVFJ7tivag&e=1796605072|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-04a972a58b",
-    "title": "Troyes vs Lyon",
+    "matchId": "mm-own-eaf7d78c00",
+    "title": "Marseille vs Nice",
     "league": "Ligue 1",
     "category": "football",
-    "date": 1796565600000,
-    "status": "upcoming",
+    "date": 1796586300000,
+    "status": "live",
     "teams": {
       "home": {
-        "name": "Troyes",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png"
+        "name": "Marseille",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
       },
       "away": {
-        "name": "Lyon",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
+        "name": "Nice",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/ligue1/2026-12-06/try-lyon/playlist.m3u8?tk=muvDzcQoJV5GX9tBK3_rww&e=1796605078|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/ligue1/2026-12-06/olm-nice/playlist.m3u8?tk=wDPxj3sWVpk_ESneIyEACQ&e=1796634677|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-8239e05342",
-    "title": "Panathinaikos vs Aris",
-    "league": "Greek Super League",
-    "category": "football",
-    "date": 1796571000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Panathinaikos",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png"
-      },
-      "away": {
-        "name": "Aris",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/11553.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2490336",
-    "title": "Piast Gliwice vs Jagiellonia Białystok",
-    "league": "Polish Ekstraklasa",
-    "category": "football",
-    "date": 1796574600000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Piast Gliwice",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/qywuux1448219182.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Jagiellonia Białystok",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ucze1y1601404699.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401882292",
-    "title": "Ceuta vs Albacete",
+    "matchId": "espn-401883097",
+    "title": "Girona vs Real Valladolid",
     "league": "Spanish LALIGA 2",
     "category": "football",
-    "date": 1796578200000,
-    "status": "upcoming",
+    "date": 1796587200000,
+    "status": "live",
     "teams": {
       "home": {
-        "name": "Ceuta",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/5404.png",
+        "name": "Girona",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
         "color": ""
       },
       "away": {
-        "name": "Albacete",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
+        "name": "Real Valladolid",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/95.png",
         "color": ""
       }
     },
@@ -841,7 +131,7 @@
     "league": "Portugal Liga 3",
     "category": "football",
     "date": 1796587200000,
-    "status": "upcoming",
+    "status": "live",
     "teams": {
       "home": {
         "name": "Mafra",
@@ -852,6 +142,268 @@
         "name": "Atlético CP",
         "badge": "https://r2.thesportsdb.com/images/media/team/badge/jozmvf1724861466.png",
         "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-323601194a",
+    "title": "Atlético Madrid vs Real Betis",
+    "league": "LaLiga",
+    "category": "football",
+    "date": 1796587200000,
+    "status": "live",
+    "teams": {
+      "home": {
+        "name": "Atlético Madrid",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+      },
+      "away": {
+        "name": "Real Betis",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/laliga/2026-12-06/atm-bet/playlist.m3u8?tk=FhfOjBGZqHjD7P5HqfLf9A&e=1796634678|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-dcb8dcd688",
+    "title": "Rosario Central vs Boca Juniors",
+    "league": "Liga Argentina",
+    "category": "football",
+    "date": 1796587200000,
+    "status": "live",
+    "teams": {
+      "home": {
+        "name": "Rosario Central",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-b417efb683",
+    "title": "FC Famalicao vs Académico de Viseu",
+    "league": "Primeira Liga",
+    "category": "football",
+    "date": 1796589000000,
+    "status": "live",
+    "teams": {
+      "home": {
+        "name": "FC Famalicao",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png"
+      },
+      "away": {
+        "name": "Académico de Viseu",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-589deda20f",
+    "title": "FC Dallas vs St. Louis CITY SC",
+    "league": "MLS",
+    "category": "football",
+    "date": 1796589000000,
+    "status": "live",
+    "teams": {
+      "home": {
+        "name": "FC Dallas",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/185.png"
+      },
+      "away": {
+        "name": "St. Louis CITY SC",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-78934dbacf",
+    "title": "Cobresal vs Colo Colo",
+    "league": "Chilean Primera",
+    "category": "football",
+    "date": 1796590800000,
+    "status": "live",
+    "teams": {
+      "home": {
+        "name": "Cobresal",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/4133.png"
+      },
+      "away": {
+        "name": "Colo Colo",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2688.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-069e278217",
+    "title": "O'Higgins vs Coquimbo Unido",
+    "league": "Chilean Primera",
+    "category": "football",
+    "date": 1796590800000,
+    "status": "live",
+    "teams": {
+      "home": {
+        "name": "O'Higgins",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/6072.png"
+      },
+      "away": {
+        "name": "Coquimbo Unido",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/8186.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-8b858949e3",
+    "title": "Universidad de Chile vs Unión La Calera",
+    "league": "Chilean Primera",
+    "category": "football",
+    "date": 1796590800000,
+    "status": "live",
+    "teams": {
+      "home": {
+        "name": "Universidad de Chile",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/4139.png"
+      },
+      "away": {
+        "name": "Unión La Calera",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/10144.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-f99ed7546b",
+    "title": "River Plate vs Independiente",
+    "league": "Liga Argentina",
+    "category": "football",
+    "date": 1796594400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "River Plate",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png"
+      },
+      "away": {
+        "name": "Independiente",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-1b701894bd",
+    "title": "Peñarol vs Liverpool",
+    "league": "Liga AUF Uruguay",
+    "category": "football",
+    "date": 1796594400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Peñarol",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png"
+      },
+      "away": {
+        "name": "Liverpool",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401937447",
+    "title": "Vancouver Whitecaps vs San Jose Earthquakes",
+    "league": "MLS",
+    "category": "football",
+    "date": 1796599800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Vancouver Whitecaps",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png",
+        "color": ""
+      },
+      "away": {
+        "name": "San Jose Earthquakes",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/191.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-1489420492",
+    "title": "Guadalajara vs Monterrey",
+    "league": "Liga MX",
+    "category": "football",
+    "date": 1796609220000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Guadalajara",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png"
+      },
+      "away": {
+        "name": "Monterrey",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-07986f0d5a",
+    "title": "Abha vs Al Kholood",
+    "league": "Saudi Pro League",
+    "category": "football",
+    "date": 1796650800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Abha",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png"
+      },
+      "away": {
+        "name": "Al Kholood",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-6e32facd77",
+    "title": "Kasimpasa vs Goztepe",
+    "league": "Süper Lig",
+    "category": "football",
+    "date": 1796662800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Kasimpasa",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png"
+      },
+      "away": {
+        "name": "Goztepe",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png"
       }
     },
     "hlsUrl": "",
@@ -874,124 +426,384 @@
         "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/seriea/2026-12-07/ven-sas/playlist.m3u8?tk=IdJYNOdNXJ3v7l5dpHsa8A&e=1796605108|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/seriea/2026-12-07/ven-sas/playlist.m3u8?tk=QWy_NQP0md4RDvGPvL57vQ&e=1796634685|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-fcf6904b48",
-    "title": "Barcelona vs Manchester City",
+    "matchId": "mm-own-53735eb956",
+    "title": "Fiorentina vs Cagliari",
+    "league": "Serie A",
+    "category": "football",
+    "date": 1796672700000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Fiorentina",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
+      },
+      "away": {
+        "name": "Cagliari",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/seriea/2026-12-07/fio-cag/playlist.m3u8?tk=P6fVWHBZsK0hhLx1o8JQtw&e=1796634686|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-7e7faae5d3",
+    "title": "Sevilla vs Málaga",
+    "league": "LaLiga",
+    "category": "football",
+    "date": 1796673600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Sevilla",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+      },
+      "away": {
+        "name": "Málaga",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/laliga/2026-12-07/sev-mcf/playlist.m3u8?tk=P6fVWHBZsK0hhLx1o8JQtw&e=1796634686|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-6054b0c02f",
+    "title": "Alverca vs Moreirense",
+    "league": "Primeira Liga",
+    "category": "football",
+    "date": 1796674500000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Alverca",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png"
+      },
+      "away": {
+        "name": "Moreirense",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-734b6b8f25",
+    "title": "Viking FK vs Feyenoord Rotterdam",
+    "league": "Champions League",
+    "category": "football",
+    "date": 1796751900000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Viking FK",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png"
+      },
+      "away": {
+        "name": "Feyenoord Rotterdam",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-350452bc9a",
+    "title": "Villarreal vs Sabah FK",
+    "league": "Champions League",
+    "category": "football",
+    "date": 1796751900000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Villarreal",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
+      },
+      "away": {
+        "name": "Sabah FK",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-359d4cdb61",
+    "title": "Blackburn Rovers vs Norwich City",
+    "league": "Championship",
+    "category": "football",
+    "date": 1796759100000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Blackburn Rovers",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png"
+      },
+      "away": {
+        "name": "Norwich City",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-3d77e012fb",
+    "title": "Millwall vs Sheffield United",
+    "league": "Championship",
+    "category": "football",
+    "date": 1796759100000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Millwall",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png"
+      },
+      "away": {
+        "name": "Sheffield United",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-458c6e35b2",
+    "title": "Queens Park Rangers vs Wolverhampton Wanderers",
+    "league": "Championship",
+    "category": "football",
+    "date": 1796759100000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Queens Park Rangers",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png"
+      },
+      "away": {
+        "name": "Wolverhampton Wanderers",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-5bcea2f9c2",
+    "title": "Swansea City vs Bolton Wanderers",
+    "league": "Championship",
+    "category": "football",
+    "date": 1796759100000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Swansea City",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png"
+      },
+      "away": {
+        "name": "Bolton Wanderers",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-c77af94f21",
+    "title": "West Bromwich Albion vs Cardiff City",
+    "league": "Championship",
+    "category": "football",
+    "date": 1796759100000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "West Bromwich Albion",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png"
+      },
+      "away": {
+        "name": "Cardiff City",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-9c12040e66",
+    "title": "Wrexham vs Charlton Athletic",
+    "league": "Championship",
+    "category": "football",
+    "date": 1796759100000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Wrexham",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png"
+      },
+      "away": {
+        "name": "Charlton Athletic",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-e0ac8e1faa",
+    "title": "AEK Athens vs Galatasaray",
     "league": "Champions League",
     "category": "football",
     "date": 1796760000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Barcelona",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+        "name": "AEK Athens",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png"
       },
       "away": {
-        "name": "Manchester City",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+        "name": "Galatasaray",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-42ba825047",
-    "title": "Lens vs Bodo/Glimt",
+    "matchId": "mm-own-3653874c82",
+    "title": "Aston Villa vs Paris Saint-Germain",
+    "league": "Champions League",
+    "category": "football",
+    "date": 1796760000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Aston Villa",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+      },
+      "away": {
+        "name": "Paris Saint-Germain",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-4c20c95c8b",
+    "title": "Borussia Dortmund vs Internazionale",
     "league": "Champions League",
     "category": "football",
     "date": 1796846400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Lens",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
+        "name": "Borussia Dortmund",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
       },
       "away": {
-        "name": "Bodo/Glimt",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png"
+        "name": "Internazionale",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-267fb8d9d0",
-    "title": "NK Celje vs Olympiacos",
+    "matchId": "mm-own-7e236aab94",
+    "title": "AZ Alkmaar vs SK Sturm Graz",
     "league": "Europa League",
     "category": "football",
     "date": 1796924700000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "NK Celje",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png"
+        "name": "AZ Alkmaar",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png"
       },
       "away": {
-        "name": "Olympiacos",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png"
+        "name": "SK Sturm Graz",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-b25d6fd41c",
-    "title": "Benfica vs OFI Crete",
-    "league": "Europa League",
+    "matchId": "mm-own-9d07ccb409",
+    "title": "SC Freiburg vs Panathinaikos",
+    "league": "Conference League",
+    "category": "football",
+    "date": 1796924700000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "SC Freiburg",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
+      },
+      "away": {
+        "name": "Panathinaikos",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-9225a30ee5",
+    "title": "Brighton & Hove Albion vs AS Monaco",
+    "league": "Conference League",
     "category": "football",
     "date": 1796932800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Benfica",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
+        "name": "Brighton & Hove Albion",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
       },
       "away": {
-        "name": "OFI Crete",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png"
+        "name": "AS Monaco",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-db6c77abf8",
-    "title": "Al Kholood vs Al Hilal",
-    "league": "Saudi Pro League",
+    "matchId": "mm-own-d77a582f3d",
+    "title": "Hamburg SV vs Schalke 04",
+    "league": "Bundesliga",
     "category": "football",
-    "date": 1797000600000,
+    "date": 1797017400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Al Kholood",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png"
+        "name": "Hamburg SV",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png"
       },
       "away": {
-        "name": "Al Hilal",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png"
+        "name": "Schalke 04",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-f8c1534660",
-    "title": "Stevenage vs Stockport County",
-    "league": "League One",
+    "matchId": "mm-own-9d3f601105",
+    "title": "Tranmere Rovers vs York City",
+    "league": "League Two",
     "category": "football",
     "date": 1797078600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Stevenage",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/285.png"
+        "name": "Tranmere Rovers",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png"
       },
       "away": {
-        "name": "Stockport County",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/400.png"
+        "name": "York City",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png"
       }
     },
     "hlsUrl": "",
@@ -1018,235 +830,231 @@
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-bd1124c776",
-    "title": "Peterborough United vs Barnsley",
+    "matchId": "mm-own-f026726188",
+    "title": "Notts County vs Plymouth Argyle",
     "league": "League One",
     "category": "football",
     "date": 1797087600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Peterborough United",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/342.png"
+        "name": "Notts County",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png"
       },
       "away": {
-        "name": "Barnsley",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png"
+        "name": "Plymouth Argyle",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/307.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-cf6ca99904",
-    "title": "Paris Saint-Germain vs Paris FC",
+    "matchId": "mm-own-68cfd807e9",
+    "title": "Villarreal vs Rayo Vallecano",
+    "league": "LaLiga",
+    "category": "football",
+    "date": 1797088500000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Villarreal",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
+      },
+      "away": {
+        "name": "Rayo Vallecano",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-56e8136742",
+    "title": "Angers vs Strasbourg",
     "league": "Ligue 1",
     "category": "football",
-    "date": 1797092100000,
+    "date": 1797104700000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Paris Saint-Germain",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+        "name": "Angers",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png"
       },
       "away": {
-        "name": "Paris FC",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png"
+        "name": "Strasbourg",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-dd35b34b71",
-    "title": "Gil Vicente vs Sporting CP",
-    "league": "Primeira Liga",
+    "matchId": "mm-own-66f96d59ca",
+    "title": "Willem II vs ADO Den Haag",
+    "league": "Eredivisie",
     "category": "football",
-    "date": 1797107400000,
+    "date": 1797168600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Gil Vicente",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png"
+        "name": "Willem II",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png"
       },
       "away": {
-        "name": "Sporting CP",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
+        "name": "ADO Den Haag",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-1806266dad",
-    "title": "Mainz vs SC Freiburg",
-    "league": "Bundesliga",
+    "matchId": "mm-own-3e17eff1f1",
+    "title": "Stade Rennais vs AS Monaco",
+    "league": "Ligue 1",
     "category": "football",
-    "date": 1797172200000,
+    "date": 1797178500000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Mainz",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png"
+        "name": "Stade Rennais",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png"
       },
       "away": {
-        "name": "SC Freiburg",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
+        "name": "AS Monaco",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-82a28058db",
-    "title": "Napoli vs AC Milan",
-    "league": "Serie A",
+    "matchId": "mm-own-d41a25003f",
+    "title": "United States vs Jamaica",
+    "league": "International Friendly",
     "category": "football",
-    "date": 1797191100000,
+    "date": 1797193800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Napoli",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
+        "name": "United States",
+        "badge": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
       },
       "away": {
-        "name": "AC Milan",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
+        "name": "Jamaica",
+        "badge": "https://a.espncdn.com/i/teamlogos/countries/500/jam.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401906776",
-    "title": "Florida Gators vs Vermont Catamounts",
-    "league": "NCAA Men's Basketball",
-    "category": "basketball",
-    "date": 1796576400000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Florida Gators",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Vermont Catamounts",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-06/uvm-fla/playlist.m3u8?tk=ZLUHP08Rv0ODKlbNT4zmCw&e=1796605186|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2596937",
-    "title": "Windy City Bulls vs Iowa Wolves",
-    "league": "NBA G League",
-    "category": "basketball",
-    "date": 1796587200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Windy City Bulls",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/isbnf51487269460.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Iowa Wolves",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0uyczv1586422339.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401937101",
-    "title": "Oklahoma City Thunder vs Los Angeles Lakers",
+    "matchId": "espn-401937099",
+    "title": "New York Knicks vs Washington Wizards",
     "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1796601600000,
+    "date": 1796598000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Oklahoma City Thunder",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+        "name": "New York Knicks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
         "color": ""
       },
       "away": {
-        "name": "Los Angeles Lakers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "name": "Washington Wizards",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-06/lal-okc/playlist.m3u8?tk=MkR1DyPsCzvnvBn_JdR7fA&e=1796605198|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-06/wsh-ny/playlist.m3u8?tk=hN-afmr8X4rhbkeZfX9_hQ&e=1796634777|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401906086",
-    "title": "Kentucky Wildcats vs Louisville Cardinals",
-    "league": "NCAA Women's Basketball",
+    "matchId": "espn-401918458",
+    "title": "Ole Miss Rebels vs William & Mary Tribe",
+    "league": "NCAA Men's Basketball",
     "category": "basketball",
-    "date": 1796868000000,
+    "date": 1796691600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Kentucky Wildcats",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+        "name": "Ole Miss Rebels",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
         "color": ""
       },
       "away": {
-        "name": "Louisville Cardinals",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+        "name": "William & Mary Tribe",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2729.png",
         "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-07/wm-miss/playlist.m3u8?tk=erC1SGlbPeI33wImVV8TtA&e=1796634783|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-158",
+    "title": "Virtus Bologna vs Maccabi",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1797017400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Virtus Bologna",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
+      },
+      "away": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401873102",
-    "title": "Tennessee Titans vs Washington Commanders",
+    "matchId": "espn-401873104",
+    "title": "Arizona Cardinals vs Philadelphia Eagles",
     "league": "National Football League",
     "category": "american-football",
-    "date": 1796580000000,
-    "status": "upcoming",
+    "date": 1796591100000,
+    "status": "live",
     "teams": {
       "home": {
-        "name": "Tennessee Titans",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+        "name": "Arizona Cardinals",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
         "color": ""
       },
       "away": {
-        "name": "Washington Commanders",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+        "name": "Philadelphia Eagles",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-06/wsh-ten/playlist.m3u8?tk=bD136EoSsNxrlDGUINd0cg&e=1796605210|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-06/phi-ari/playlist.m3u8?tk=L623fXp88CStQ8nI5oBqIA&e=1796634795|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401935432",
-    "title": "New York Sirens vs Boston Fleet",
-    "league": "PWHL",
+    "matchId": "espn-401892876",
+    "title": "Seattle Kraken vs Buffalo Sabres",
+    "league": "National Hockey League",
     "category": "hockey",
-    "date": 1796587200000,
+    "date": 1796605200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "New York Sirens",
-        "badge": "https://a.espncdn.com/i/teamlogos/pwhl/500/scoreboard/135283.png",
+        "name": "Seattle Kraken",
+        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
         "color": ""
       },
       "away": {
-        "name": "Boston Fleet",
-        "badge": "https://a.espncdn.com/i/teamlogos/pwhl/500/scoreboard/135279.png",
+        "name": "Buffalo Sabres",
+        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
         "color": ""
       }
     },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nhl/2026-12-06/buf-sea/playlist.m3u8?tk=q6AVQ2s3eSBx_l_gsm2v3A&e=1796634801|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]
