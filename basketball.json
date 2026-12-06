@@ -1,20 +1,42 @@
 [
   {
-    "matchId": "tsdb-2571811",
-    "title": "Real Madrid Baloncesto vs BC Andorra",
-    "league": "Spanish Liga ACB",
+    "matchId": "espn-401906776",
+    "title": "Florida Gators vs Vermont Catamounts",
+    "league": "NCAA Men's Basketball",
     "category": "basketball",
-    "date": 1796556600000,
+    "date": 1796576400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Real Madrid Baloncesto",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/g4ev2c1522175902.png",
+        "name": "Florida Gators",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
         "color": ""
       },
       "away": {
-        "name": "BC Andorra",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/4oyjtu1538210898.png",
+        "name": "Vermont Catamounts",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-06/uvm-fla/playlist.m3u8?tk=ZLUHP08Rv0ODKlbNT4zmCw&e=1796605186|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2596937",
+    "title": "Windy City Bulls vs Iowa Wolves",
+    "league": "NBA G League",
+    "category": "basketball",
+    "date": 1796587200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Windy City Bulls",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/isbnf51487269460.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Iowa Wolves",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0uyczv1586422339.png",
         "color": ""
       }
     },
@@ -22,86 +44,44 @@
     "sdUrl": ""
   },
   {
-    "matchId": "tsdb-2621551",
-    "title": "Iona vs Marist",
-    "league": "NCAA Division I Basketball Mens",
-    "category": "basketball",
-    "date": 1796580000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Iona",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ddhih71583093031.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Marist",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/gdqiqf1583785697.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2621560",
-    "title": "Jacksonville State vs Louisiana Tech",
-    "league": "NCAA Division I Basketball Mens",
-    "category": "basketball",
-    "date": 1796590800000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Jacksonville State",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0uzkw21641186094.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Louisiana Tech",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/vfvfuy1583505180.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401937102",
-    "title": "Denver Nuggets vs Sacramento Kings",
+    "matchId": "espn-401937101",
+    "title": "Oklahoma City Thunder vs Los Angeles Lakers",
     "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1796608800000,
+    "date": 1796601600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Denver Nuggets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "name": "Oklahoma City Thunder",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
         "color": ""
       },
       "away": {
-        "name": "Sacramento Kings",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "name": "Los Angeles Lakers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-06/sac-den/playlist.m3u8?tk=cXHzZ7VbWvMtMN6_sSA-eQ&e=1796569463|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-06/lal-okc/playlist.m3u8?tk=MkR1DyPsCzvnvBn_JdR7fA&e=1796605198|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-154",
-    "title": "Paris vs Real Madrid",
-    "league": "EuroLeague",
+    "matchId": "espn-401906086",
+    "title": "Kentucky Wildcats vs Louisville Cardinals",
+    "league": "NCAA Women's Basketball",
     "category": "basketball",
-    "date": 1796931900000,
+    "date": 1796868000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Paris Basketball",
-        "badge": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png"
+        "name": "Kentucky Wildcats",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+        "color": ""
       },
       "away": {
-        "name": "Real Madrid",
-        "badge": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png"
+        "name": "Louisville Cardinals",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+        "color": ""
       }
     },
     "hlsUrl": "",
