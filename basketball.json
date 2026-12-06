@@ -1,43 +1,107 @@
 [
   {
-    "matchId": "espn-401909453",
-    "title": "Portland Trail Blazers vs Memphis Grizzlies",
-    "league": "National Basketball Association",
+    "matchId": "tsdb-2571811",
+    "title": "Real Madrid Baloncesto vs BC Andorra",
+    "league": "Spanish Liga ACB",
     "category": "basketball",
-    "date": 1796526000000,
+    "date": 1796556600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Portland Trail Blazers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "name": "Real Madrid Baloncesto",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/g4ev2c1522175902.png",
         "color": ""
       },
       "away": {
-        "name": "Memphis Grizzlies",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "name": "BC Andorra",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/4oyjtu1538210898.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-05/mem-por/playlist.m3u8?tk=X4sN0nRHgpAF_D7_kU0SJw&e=1796550419|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "tsdb-2595979",
-    "title": "Oklahoma vs Alabama State",
+    "matchId": "tsdb-2621551",
+    "title": "Iona vs Marist",
     "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1796695200000,
+    "date": 1796580000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Oklahoma",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8mom0n1583961135.png",
+        "name": "Iona",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ddhih71583093031.png",
         "color": ""
       },
       "away": {
-        "name": "Alabama State",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/f4fq8g1580996541.png",
+        "name": "Marist",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/gdqiqf1583785697.png",
         "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2621560",
+    "title": "Jacksonville State vs Louisiana Tech",
+    "league": "NCAA Division I Basketball Mens",
+    "category": "basketball",
+    "date": 1796590800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Jacksonville State",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0uzkw21641186094.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Louisiana Tech",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/vfvfuy1583505180.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401937102",
+    "title": "Denver Nuggets vs Sacramento Kings",
+    "league": "National Basketball Association",
+    "category": "basketball",
+    "date": 1796608800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Denver Nuggets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Sacramento Kings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-06/sac-den/playlist.m3u8?tk=cXHzZ7VbWvMtMN6_sSA-eQ&e=1796569463|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-154",
+    "title": "Paris vs Real Madrid",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1796931900000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Paris Basketball",
+        "badge": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png"
+      },
+      "away": {
+        "name": "Real Madrid",
+        "badge": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png"
       }
     },
     "hlsUrl": "",
