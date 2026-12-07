@@ -1,42 +1,20 @@
 [
   {
-    "matchId": "espn-401921882",
-    "title": "Iowa Hawkeyes vs Indiana Hoosiers",
-    "league": "NCAA Men's Basketball",
+    "matchId": "tsdb-2564116",
+    "title": "Anwil vs MKS Dąbrowa Górnicza",
+    "league": "Polish Basketball League",
     "category": "basketball",
-    "date": 1796688000000,
+    "date": 1796670900000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Iowa Hawkeyes",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+        "name": "Anwil",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/1pwmnz1571938276.png",
         "color": ""
       },
       "away": {
-        "name": "Indiana Hoosiers",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-07/iu-iowa/playlist.m3u8?tk=OUqVJvM5zirgYn_PE2U6Ig&e=1796655926|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2621610",
-    "title": "Saint Marys-California vs New Mexico State",
-    "league": "NCAA Division I Basketball Mens",
-    "category": "basketball",
-    "date": 1796871600000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Saint Marys-California",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/fbntky1585148306.png",
-        "color": ""
-      },
-      "away": {
-        "name": "New Mexico State",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/hrh8s81584653745.png",
+        "name": "MKS Dąbrowa Górnicza",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/onw70i1630692770.png",
         "color": ""
       }
     },
@@ -44,22 +22,42 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401918710",
-    "title": "Arkansas State Red Wolves vs Mississippi Valley State Devilettes",
-    "league": "NCAA Women's Basketball",
+    "matchId": "espn-401937079",
+    "title": "Atlanta Hawks vs Boston Celtics",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1797296400000,
+    "date": 1796774400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Arkansas State Red Wolves",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
+        "name": "Atlanta Hawks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
         "color": ""
       },
       "away": {
-        "name": "Mississippi Valley State Devilettes",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
+        "name": "Boston Celtics",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-08/bos-atl/playlist.m3u8?tk=OSrytCaolweQQYaH_NjGGA&e=1796698225|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-153",
+    "title": "Milan vs Bayern Munich",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1796931000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Armani Olimpia Milan",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png"
+      },
+      "away": {
+        "name": "FC Bayern Munich",
+        "badge": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png"
       }
     },
     "hlsUrl": "",
