@@ -1,63 +1,65 @@
 [
   {
-    "matchId": "espn-401937099",
-    "title": "New York Knicks vs Washington Wizards",
-    "league": "National Basketball Association",
-    "category": "basketball",
-    "date": 1796598000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "New York Knicks",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Washington Wizards",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-06/wsh-ny/playlist.m3u8?tk=hN-afmr8X4rhbkeZfX9_hQ&e=1796634777|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401918458",
-    "title": "Ole Miss Rebels vs William & Mary Tribe",
+    "matchId": "espn-401921882",
+    "title": "Iowa Hawkeyes vs Indiana Hoosiers",
     "league": "NCAA Men's Basketball",
     "category": "basketball",
-    "date": 1796691600000,
+    "date": 1796688000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Ole Miss Rebels",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+        "name": "Iowa Hawkeyes",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
         "color": ""
       },
       "away": {
-        "name": "William & Mary Tribe",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2729.png",
+        "name": "Indiana Hoosiers",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-07/wm-miss/playlist.m3u8?tk=erC1SGlbPeI33wImVV8TtA&e=1796634783|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-07/iu-iowa/playlist.m3u8?tk=OUqVJvM5zirgYn_PE2U6Ig&e=1796655926|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-158",
-    "title": "Virtus Bologna vs Maccabi",
-    "league": "EuroLeague",
+    "matchId": "tsdb-2621610",
+    "title": "Saint Marys-California vs New Mexico State",
+    "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1797017400000,
+    "date": 1796871600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Virtus Bologna",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
+        "name": "Saint Marys-California",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/fbntky1585148306.png",
+        "color": ""
       },
       "away": {
-        "name": "Maccabi Rapyd Tel Aviv",
-        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
+        "name": "New Mexico State",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/hrh8s81584653745.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401918710",
+    "title": "Arkansas State Red Wolves vs Mississippi Valley State Devilettes",
+    "league": "NCAA Women's Basketball",
+    "category": "basketball",
+    "date": 1797296400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Arkansas State Red Wolves",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Mississippi Valley State Devilettes",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
+        "color": ""
       }
     },
     "hlsUrl": "",
