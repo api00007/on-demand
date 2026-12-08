@@ -1,20 +1,20 @@
 [
   {
-    "matchId": "tsdb-2608077",
-    "title": "PAOK BC vs KK Bosna Royal",
+    "matchId": "tsdb-2588521",
+    "title": "Bahçeşehir Koleji SK vs BC Balkan Botevgrad",
     "league": "EuroCup Basketball",
     "category": "basketball",
-    "date": 1796752800000,
-    "status": "upcoming",
+    "date": 1796745600000,
+    "status": "live",
     "teams": {
       "home": {
-        "name": "PAOK BC",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/xojprw1792765762.png",
+        "name": "Bahçeşehir Koleji SK",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/twgvxv1726910272.png",
         "color": ""
       },
       "away": {
-        "name": "KK Bosna Royal",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/lswi3v1593666575.png",
+        "name": "BC Balkan Botevgrad",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/lx6a311759323831.png",
         "color": ""
       }
     },
@@ -22,42 +22,64 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401906786",
-    "title": "Duke Blue Devils vs Georgia Bulldogs",
-    "league": "NCAA Men's Basketball",
+    "matchId": "tsdb-2621583",
+    "title": "Columbia vs Hofstra",
+    "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1796781600000,
+    "date": 1796774400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Duke Blue Devils",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+        "name": "Columbia",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/hycjlg1581687341.png",
         "color": ""
       },
       "away": {
-        "name": "Georgia Bulldogs",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+        "name": "Hofstra",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/oehh511641185172.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-08/uga-duke/playlist.m3u8?tk=dJguUoSPO3YEtf-gNlzxXw&e=1796745826|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-160",
-    "title": "Panathinaikos vs Olympiacos",
-    "league": "EuroLeague",
+    "matchId": "tsdb-2596948",
+    "title": "Salt Lake City Stars vs Santa Cruz Warriors",
+    "league": "NBA G League",
     "category": "basketball",
-    "date": 1797016500000,
+    "date": 1796864400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Panathinaikos AKTOR Athens",
-        "badge": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png"
+        "name": "Salt Lake City Stars",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/y0jbcn1757851068.png",
+        "color": ""
       },
       "away": {
-        "name": "Olympiacos Piraeus",
-        "badge": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png"
+        "name": "Santa Cruz Warriors",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8lwky91574003946.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-164",
+    "title": "Fenerbahce vs Hapoel TLV",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1797362100000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png"
+      },
+      "away": {
+        "name": "Hapoel IBI Tel Aviv",
+        "badge": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png"
       }
     },
     "hlsUrl": "",
