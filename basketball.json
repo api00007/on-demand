@@ -1,42 +1,20 @@
 [
   {
-    "matchId": "tsdb-2628844",
-    "title": "DePaul vs Maine",
-    "league": "NCAA Division I Basketball Mens",
-    "category": "basketball",
-    "date": 1796781600000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "DePaul",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/dcibjx1794249875.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Maine",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/d4bv5l1583785618.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2571819",
-    "title": "BC Andorra vs Basket Zaragoza",
-    "league": "Spanish Liga ACB",
+    "matchId": "tsdb-2588519",
+    "title": "Hapoel Jerusalem BC vs KK Cedevita Olimpija",
+    "league": "EuroCup Basketball",
     "category": "basketball",
     "date": 1796842800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "BC Andorra",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/4oyjtu1538210898.png",
+        "name": "Hapoel Jerusalem BC",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/zaoxg71792765639.png",
         "color": ""
       },
       "away": {
-        "name": "Basket Zaragoza",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/yrames1721554095.png",
+        "name": "KK Cedevita Olimpija",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ef3e6j1673366478.png",
         "color": ""
       }
     },
@@ -44,42 +22,86 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401921886",
-    "title": "Maryland Terrapins vs Michigan State Spartans",
-    "league": "NCAA Men's Basketball",
+    "matchId": "tsdb-2596948",
+    "title": "Salt Lake City Stars vs Santa Cruz Warriors",
+    "league": "NBA G League",
     "category": "basketball",
-    "date": 1796866200000,
+    "date": 1796864400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Maryland Terrapins",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
+        "name": "Salt Lake City Stars",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/y0jbcn1757851068.png",
         "color": ""
       },
       "away": {
-        "name": "Michigan State Spartans",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+        "name": "Santa Cruz Warriors",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8lwky91574003946.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-09/msu-md/playlist.m3u8?tk=hTzlQmC-RL172eR3DP-srg&e=1796826034|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-159",
-    "title": "Partizan vs FC Barcelona",
-    "league": "EuroLeague",
+    "matchId": "espn-401937107",
+    "title": "Charlotte Hornets vs New York Knicks",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1797018300000,
+    "date": 1796947200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Partizan Mozzart Bet Belgrade",
-        "badge": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png"
+        "name": "Charlotte Hornets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+        "color": ""
       },
       "away": {
-        "name": "FC Barcelona",
-        "badge": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png"
+        "name": "New York Knicks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-10/ny-cha/playlist.m3u8?tk=iwcWXAWtEImpXWkRFoGklQ&e=1796875465|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401937117",
+    "title": "LA Clippers vs Houston Rockets",
+    "league": "National Basketball Association",
+    "category": "basketball",
+    "date": 1796959800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "LA Clippers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-10/hou-lac/playlist.m3u8?tk=B8cNpiEd8JvuWrmM6EQ2qA&e=1796875471|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-170",
+    "title": "Panathinaikos vs Crvena Zvezda",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1797448500000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Panathinaikos AKTOR Athens",
+        "badge": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png"
+      },
+      "away": {
+        "name": "Crvena Zvezda Meridianbet Belgrade",
+        "badge": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png"
       }
     },
     "hlsUrl": "",
