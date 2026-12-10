@@ -1,24 +1,46 @@
 [
   {
-    "matchId": "espn-401873118",
-    "title": "Las Vegas Raiders vs Los Angeles Chargers",
+    "matchId": "espn-401873119",
+    "title": "Cincinnati Bengals vs Kansas City Chiefs",
     "league": "National Football League",
     "category": "american-football",
-    "date": 1797195900000,
+    "date": 1797184800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Las Vegas Raiders",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+        "name": "Cincinnati Bengals",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
         "color": ""
       },
       "away": {
-        "name": "Los Angeles Chargers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+        "name": "Kansas City Chiefs",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-13/lac-lv/playlist.m3u8?tk=gIzLv3zVdR5BWu-sjSjIpw&e=1796875483|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-13/kc-cin/playlist.m3u8?tk=r5xVan0kS5DnrP2xERYLPQ&e=1796927870|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401873117",
+    "title": "Detroit Lions vs Tennessee Titans",
+    "league": "National Football League",
+    "category": "american-football",
+    "date": 1797184800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Detroit Lions",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Tennessee Titans",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-13/ten-det/playlist.m3u8?tk=FEo3CMe3xsA2YVojTLMa_A&e=1796927871|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]
