@@ -1,46 +1,24 @@
 [
   {
-    "matchId": "tsdb-2571822",
-    "title": "Bàsquet Girona vs CB San Pablo Burgos",
-    "league": "Spanish Liga ACB",
+    "matchId": "tsdb-2599085",
+    "title": "Gaziantep Basketbol vs Kahramanmaraş Kipaş İstiklal Basket",
+    "league": "Turkish Basketball First League",
     "category": "basketball",
-    "date": 1797015600000,
+    "date": 1797084000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Bàsquet Girona",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/lfmc951632570105.png",
+        "name": "Gaziantep Basketbol",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/00s02e1523093962.png",
         "color": ""
       },
       "away": {
-        "name": "CB San Pablo Burgos",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/mxxdl61792766118.png",
+        "name": "Kahramanmaraş Kipaş İstiklal Basket",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ix04k21757585268.png",
         "color": ""
       }
     },
     "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401916293",
-    "title": "Indiana Hoosiers vs UCF Knights",
-    "league": "NCAA Men's Basketball",
-    "category": "basketball",
-    "date": 1797094800000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Indiana Hoosiers",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-        "color": ""
-      },
-      "away": {
-        "name": "UCF Knights",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-12/ucf-iu/playlist.m3u8?tk=sT2_U8qvWp1ZOyKfvALRkA&e=1797041120|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
@@ -62,7 +40,29 @@
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-12/tntc-ariz/playlist.m3u8?tk=vFDrVVJQE-mscLE5bcospQ&e=1797041126|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-12/tntc-ariz/playlist.m3u8?tk=aKWH7yrXAsXgPq9yHeW-BQ&e=1797103685|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2621663",
+    "title": "Fresno State vs San Francisco",
+    "league": "NCAA Division I Basketball Mens",
+    "category": "basketball",
+    "date": 1797111000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Fresno State",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/tuk18x1582054425.png",
+        "color": ""
+      },
+      "away": {
+        "name": "San Francisco",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/zz8dmg1585409459.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
@@ -84,44 +84,46 @@
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-12/den-utah/playlist.m3u8?tk=93IXUVrDHyOMQvogRckoVQ&e=1797041132|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-12/den-utah/playlist.m3u8?tk=r0PvMzGTr7m2qgRYhkLA4A&e=1797103697|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-165",
-    "title": "Paris vs Olympiacos",
-    "league": "EuroLeague",
+    "matchId": "espn-401910101",
+    "title": "Chicago Bulls vs Houston Rockets",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1797363900000,
+    "date": 1797202800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Paris Basketball",
-        "badge": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png"
+        "name": "Chicago Bulls",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+        "color": ""
       },
       "away": {
-        "name": "Olympiacos Piraeus",
-        "badge": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png"
+        "name": "Houston Rockets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+        "color": ""
       }
     },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-13/hou-chi/playlist.m3u8?tk=BtWm8QRwc5RIMggWG8bVTA&e=1797103703|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-175",
-    "title": "Crvena Zvezda vs Besiktas",
-    "league": "EuroLeague",
+    "matchId": "mm-au-nbl-401875318",
+    "title": "Perth Wildcats vs Melbourne United",
+    "league": "NBL",
     "category": "basketball",
-    "date": 1797622200000,
+    "date": 1797417000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Crvena Zvezda Meridianbet Belgrade",
-        "badge": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png"
+        "name": "Perth Wildcats",
+        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png"
       },
       "away": {
-        "name": "Besiktas Fuzul Istanbul",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png"
+        "name": "Melbourne United",
+        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/mel.png"
       }
     },
     "hlsUrl": "",
