@@ -1,64 +1,20 @@
 [
   {
-    "matchId": "tsdb-2599085",
-    "title": "Gaziantep Basketbol vs Kahramanmaraş Kipaş İstiklal Basket",
-    "league": "Turkish Basketball First League",
-    "category": "basketball",
-    "date": 1797084000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Gaziantep Basketbol",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/00s02e1523093962.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Kahramanmaraş Kipaş İstiklal Basket",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ix04k21757585268.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401909746",
-    "title": "Arizona Wildcats vs Tennessee Tech Golden Eagles",
-    "league": "NCAA Men's Basketball",
-    "category": "basketball",
-    "date": 1797103800000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Arizona Wildcats",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Tennessee Tech Golden Eagles",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-12/tntc-ariz/playlist.m3u8?tk=aKWH7yrXAsXgPq9yHeW-BQ&e=1797103685|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2621663",
-    "title": "Fresno State vs San Francisco",
+    "matchId": "tsdb-2596018",
+    "title": "Saint Louis vs DePaul",
     "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1797111000000,
-    "status": "upcoming",
+    "date": 1797118200000,
+    "status": "live",
     "teams": {
       "home": {
-        "name": "Fresno State",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/tuk18x1582054425.png",
+        "name": "Saint Louis",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/gtcbj31585148096.png",
         "color": ""
       },
       "away": {
-        "name": "San Francisco",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/zz8dmg1585409459.png",
+        "name": "DePaul",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/dcibjx1794249875.png",
         "color": ""
       }
     },
@@ -66,64 +22,106 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910096",
-    "title": "Utah Jazz vs Denver Nuggets",
-    "league": "National Basketball Association",
+    "matchId": "tsdb-2621672",
+    "title": "Murray State vs Santa Clara",
+    "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1797129000000,
+    "date": 1797137940000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Utah Jazz",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+        "name": "Murray State",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/gr6wk31647627511.png",
         "color": ""
       },
       "away": {
-        "name": "Denver Nuggets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "name": "Santa Clara",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/twoyfl1585409900.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-12/den-utah/playlist.m3u8?tk=r0PvMzGTr7m2qgRYhkLA4A&e=1797103697|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910101",
-    "title": "Chicago Bulls vs Houston Rockets",
-    "league": "National Basketball Association",
+    "matchId": "tsdb-2571832",
+    "title": "CB San Pablo Burgos vs FC Barcelona Basquet",
+    "league": "Spanish Liga ACB",
     "category": "basketball",
-    "date": 1797202800000,
+    "date": 1797184800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Chicago Bulls",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+        "name": "CB San Pablo Burgos",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/mxxdl61792766118.png",
         "color": ""
       },
       "away": {
-        "name": "Houston Rockets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+        "name": "FC Barcelona Basquet",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0tz26j1729097443.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-13/hou-chi/playlist.m3u8?tk=BtWm8QRwc5RIMggWG8bVTA&e=1797103703|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-au-nbl-401875318",
-    "title": "Perth Wildcats vs Melbourne United",
-    "league": "NBL",
+    "matchId": "espn-401910103",
+    "title": "Sacramento Kings vs New Orleans Pelicans",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1797417000000,
+    "date": 1797213600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Perth Wildcats",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png"
+        "name": "Sacramento Kings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "color": ""
       },
       "away": {
-        "name": "Melbourne United",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/mel.png"
+        "name": "New Orleans Pelicans",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-13/no-sac/playlist.m3u8?tk=YeCRK5YYcuMEZeA84Sabqg&e=1797162500|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-165",
+    "title": "Paris vs Olympiacos",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1797363900000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Paris Basketball",
+        "badge": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png"
+      },
+      "away": {
+        "name": "Olympiacos Piraeus",
+        "badge": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-177",
+    "title": "Baskonia vs Paris",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1797622200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Kosner Baskonia Vitoria-Gasteiz",
+        "badge": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png"
+      },
+      "away": {
+        "name": "Paris Basketball",
+        "badge": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png"
       }
     },
     "hlsUrl": "",
