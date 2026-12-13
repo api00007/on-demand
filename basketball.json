@@ -1,64 +1,20 @@
 [
   {
-    "matchId": "tsdb-2596018",
-    "title": "Saint Louis vs DePaul",
-    "league": "NCAA Division I Basketball Mens",
-    "category": "basketball",
-    "date": 1797118200000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Saint Louis",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/gtcbj31585148096.png",
-        "color": ""
-      },
-      "away": {
-        "name": "DePaul",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/dcibjx1794249875.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2621672",
-    "title": "Murray State vs Santa Clara",
-    "league": "NCAA Division I Basketball Mens",
-    "category": "basketball",
-    "date": 1797137940000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Murray State",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/gr6wk31647627511.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Santa Clara",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/twoyfl1585409900.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2571832",
-    "title": "CB San Pablo Burgos vs FC Barcelona Basquet",
+    "matchId": "tsdb-2571830",
+    "title": "Basquet Manresa vs Valencia Basket",
     "league": "Spanish Liga ACB",
     "category": "basketball",
-    "date": 1797184800000,
+    "date": 1797181200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "CB San Pablo Burgos",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/mxxdl61792766118.png",
+        "name": "Basquet Manresa",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/vm1il61792765973.png",
         "color": ""
       },
       "away": {
-        "name": "FC Barcelona Basquet",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0tz26j1729097443.png",
+        "name": "Valencia Basket",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/9qyc231536398868.png",
         "color": ""
       }
     },
@@ -66,16 +22,38 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910103",
-    "title": "Sacramento Kings vs New Orleans Pelicans",
+    "matchId": "espn-401910102",
+    "title": "San Antonio Spurs vs LA Clippers",
     "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1797213600000,
+    "date": 1797206400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Sacramento Kings",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "name": "San Antonio Spurs",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "color": ""
+      },
+      "away": {
+        "name": "LA Clippers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-13/lac-sa/playlist.m3u8?tk=Hxu9aYwa4pW46JjWixK_dw&e=1797207150|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401910114",
+    "title": "Los Angeles Lakers vs New Orleans Pelicans",
+    "league": "National Basketball Association",
+    "category": "basketball",
+    "date": 1797303600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Los Angeles Lakers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
         "color": ""
       },
       "away": {
@@ -84,44 +62,24 @@
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-13/no-sac/playlist.m3u8?tk=YeCRK5YYcuMEZeA84Sabqg&e=1797162500|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-14/no-lal/playlist.m3u8?tk=1j_e5VINDpG4FHbZR4dUoQ&e=1797207156|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-165",
-    "title": "Paris vs Olympiacos",
+    "matchId": "mm-el-E2026-173",
+    "title": "Fenerbahce vs Maccabi",
     "league": "EuroLeague",
     "category": "basketball",
-    "date": 1797363900000,
+    "date": 1797534000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Paris Basketball",
-        "badge": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png"
+        "name": "Fenerbahce Tarfin Istanbul",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png"
       },
       "away": {
-        "name": "Olympiacos Piraeus",
-        "badge": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-el-E2026-177",
-    "title": "Baskonia vs Paris",
-    "league": "EuroLeague",
-    "category": "basketball",
-    "date": 1797622200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Kosner Baskonia Vitoria-Gasteiz",
-        "badge": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png"
-      },
-      "away": {
-        "name": "Paris Basketball",
-        "badge": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png"
+        "name": "Maccabi Rapyd Tel Aviv",
+        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
       }
     },
     "hlsUrl": "",
