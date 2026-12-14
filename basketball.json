@@ -1,59 +1,15 @@
 [
   {
-    "matchId": "tsdb-2571830",
-    "title": "Basquet Manresa vs Valencia Basket",
-    "league": "Spanish Liga ACB",
-    "category": "basketball",
-    "date": 1797181200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Basquet Manresa",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/vm1il61792765973.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Valencia Basket",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/9qyc231536398868.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401910102",
-    "title": "San Antonio Spurs vs LA Clippers",
+    "matchId": "espn-401910103",
+    "title": "Sacramento Kings vs New Orleans Pelicans",
     "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1797206400000,
-    "status": "upcoming",
+    "date": 1797213600000,
+    "status": "live",
     "teams": {
       "home": {
-        "name": "San Antonio Spurs",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "color": ""
-      },
-      "away": {
-        "name": "LA Clippers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-13/lac-sa/playlist.m3u8?tk=Hxu9aYwa4pW46JjWixK_dw&e=1797207150|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401910114",
-    "title": "Los Angeles Lakers vs New Orleans Pelicans",
-    "league": "National Basketball Association",
-    "category": "basketball",
-    "date": 1797303600000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Los Angeles Lakers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "name": "Sacramento Kings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
         "color": ""
       },
       "away": {
@@ -62,7 +18,29 @@
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-14/no-lal/playlist.m3u8?tk=1j_e5VINDpG4FHbZR4dUoQ&e=1797207156|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-13/no-sac/playlist.m3u8?tk=5l_u3hzGLey2lpGtyN1v0Q&e=1797264685|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2607246",
+    "title": "Maccabi Kiryat Gat BC vs A.S. Ramat HaSharon",
+    "league": "Israeli Basketball National League",
+    "category": "basketball",
+    "date": 1797353100000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Maccabi Kiryat Gat BC",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/sswfh71573141585.png",
+        "color": ""
+      },
+      "away": {
+        "name": "A.S. Ramat HaSharon",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/fmh0w01648907347.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
