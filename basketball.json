@@ -1,63 +1,81 @@
 [
   {
-    "matchId": "espn-401910103",
-    "title": "Sacramento Kings vs New Orleans Pelicans",
+    "matchId": "espn-401910105",
+    "title": "Detroit Pistons vs Brooklyn Nets",
     "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1797213600000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Sacramento Kings",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-        "color": ""
-      },
-      "away": {
-        "name": "New Orleans Pelicans",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-13/no-sac/playlist.m3u8?tk=5l_u3hzGLey2lpGtyN1v0Q&e=1797264685|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2607246",
-    "title": "Maccabi Kiryat Gat BC vs A.S. Ramat HaSharon",
-    "league": "Israeli Basketball National League",
-    "category": "basketball",
-    "date": 1797353100000,
+    "date": 1797292800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Maccabi Kiryat Gat BC",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/sswfh71573141585.png",
+        "name": "Detroit Pistons",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
         "color": ""
       },
       "away": {
-        "name": "A.S. Ramat HaSharon",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/fmh0w01648907347.png",
+        "name": "Brooklyn Nets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
         "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-14/bkn-det/playlist.m3u8?tk=mnm1MQCTXA09wOvaDVVRMQ&e=1797328980|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-163",
+    "title": "Virtus Bologna vs LDLC ASVEL",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1797363000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Virtus Bologna",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
+      },
+      "away": {
+        "name": "LDLC ASVEL Villeurbanne",
+        "badge": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-173",
-    "title": "Fenerbahce vs Maccabi",
+    "matchId": "mm-el-E2026-167",
+    "title": "Besiktas vs Milan",
     "league": "EuroLeague",
     "category": "basketball",
-    "date": 1797534000000,
+    "date": 1797440400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Fenerbahce Tarfin Istanbul",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png"
+        "name": "Besiktas Fuzul Istanbul",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png"
       },
       "away": {
-        "name": "Maccabi Rapyd Tel Aviv",
-        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
+        "name": "Armani Olimpia Milan",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-178",
+    "title": "FC Barcelona vs Virtus Bologna",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1797623100000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "FC Barcelona",
+        "badge": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png"
+      },
+      "away": {
+        "name": "Virtus Bologna",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
       }
     },
     "hlsUrl": "",
