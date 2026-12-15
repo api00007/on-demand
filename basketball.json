@@ -1,27 +1,5 @@
 [
   {
-    "matchId": "espn-401910105",
-    "title": "Detroit Pistons vs Brooklyn Nets",
-    "league": "National Basketball Association",
-    "category": "basketball",
-    "date": 1797292800000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Detroit Pistons",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Brooklyn Nets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-14/bkn-det/playlist.m3u8?tk=mnm1MQCTXA09wOvaDVVRMQ&e=1797328980|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
     "matchId": "mm-el-E2026-163",
     "title": "Virtus Bologna vs LDLC ASVEL",
     "league": "EuroLeague",
@@ -42,40 +20,84 @@
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-167",
-    "title": "Besiktas vs Milan",
-    "league": "EuroLeague",
+    "matchId": "espn-401921744",
+    "title": "BYU Cougars vs Weber State Wildcats",
+    "league": "NCAA Men's Basketball",
     "category": "basketball",
-    "date": 1797440400000,
+    "date": 1797386400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Besiktas Fuzul Istanbul",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png"
+        "name": "BYU Cougars",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+        "color": ""
       },
       "away": {
-        "name": "Armani Olimpia Milan",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png"
+        "name": "Weber State Wildcats",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-15/web-byu/playlist.m3u8?tk=-woWt7rwANn-IdxKGzpUaQ&e=1797395322|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401910121",
+    "title": "Orlando Magic vs Cleveland Cavaliers",
+    "league": "National Basketball Association",
+    "category": "basketball",
+    "date": 1797465600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Orlando Magic",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Cleveland Cavaliers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-16/cle-orl/playlist.m3u8?tk=abIijtCDrJ6ml8jn60dglA&e=1797395328|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-171",
+    "title": "Hapoel TLV vs Zalgiris",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1797530400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Hapoel IBI Tel Aviv",
+        "badge": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png"
+      },
+      "away": {
+        "name": "Zalgiris Kaunas",
+        "badge": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-178",
-    "title": "FC Barcelona vs Virtus Bologna",
-    "league": "EuroLeague",
+    "matchId": "mm-au-nbl-401875341",
+    "title": "South East Melbourne Phoenix vs Sydney Kings",
+    "league": "NBL",
     "category": "basketball",
-    "date": 1797623100000,
+    "date": 1797670800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "FC Barcelona",
-        "badge": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png"
+        "name": "South East Melbourne Phoenix",
+        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png"
       },
       "away": {
-        "name": "Virtus Bologna",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
+        "name": "Sydney Kings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/syd.png"
       }
     },
     "hlsUrl": "",
