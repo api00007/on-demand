@@ -1,63 +1,81 @@
 [
   {
-    "matchId": "tsdb-2621749",
-    "title": "Iowa vs Bethune-Cookman",
-    "league": "NCAA Division I Basketball Mens",
+    "matchId": "mm-el-E2026-172",
+    "title": "LDLC ASVEL vs Dubai",
+    "league": "EuroLeague",
     "category": "basketball",
-    "date": 1797559200000,
-    "status": "upcoming",
+    "date": 1797534000000,
+    "status": "live",
     "teams": {
       "home": {
-        "name": "Iowa",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/o7sqoj1740945720.png",
-        "color": ""
+        "name": "LDLC ASVEL Villeurbanne",
+        "badge": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png"
       },
       "away": {
-        "name": "Bethune-Cookman",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/zy8r5e1581004661.png",
-        "color": ""
+        "name": "Dubai Basketball",
+        "badge": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910138",
-    "title": "Detroit Pistons vs Cleveland Cavaliers",
-    "league": "National Basketball Association",
+    "matchId": "mm-el-E2026-179",
+    "title": "Bayern Munich vs Panathinaikos",
+    "league": "EuroLeague",
     "category": "basketball",
-    "date": 1797640200000,
+    "date": 1797620400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Detroit Pistons",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "color": ""
+        "name": "FC Bayern Munich",
+        "badge": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png"
       },
       "away": {
-        "name": "Cleveland Cavaliers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-        "color": ""
+        "name": "Panathinaikos AKTOR Athens",
+        "badge": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-18/cle-det/playlist.m3u8?tk=JL_svfi56NtQd8_WI759rA&e=1797559384|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-182",
-    "title": "Hapoel TLV vs Partizan",
-    "league": "EuroLeague",
+    "matchId": "espn-401910142",
+    "title": "Minnesota Timberwolves vs Los Angeles Lakers",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1797965100000,
+    "date": 1797642000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Hapoel IBI Tel Aviv",
-        "badge": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png"
+        "name": "Minnesota Timberwolves",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+        "color": ""
       },
       "away": {
-        "name": "Partizan Mozzart Bet Belgrade",
-        "badge": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png"
+        "name": "Los Angeles Lakers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-18/lal-min/playlist.m3u8?tk=gl8PjU_cA1rtOjUZ3ZCC3A&e=1797579327|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-185",
+    "title": "Virtus Bologna vs Real Madrid",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1797967800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Virtus Bologna",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
+      },
+      "away": {
+        "name": "Real Madrid",
+        "badge": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png"
       }
     },
     "hlsUrl": "",
