@@ -1,81 +1,63 @@
 [
   {
-    "matchId": "mm-el-E2026-172",
-    "title": "LDLC ASVEL vs Dubai",
-    "league": "EuroLeague",
+    "matchId": "espn-401920927",
+    "title": "Nebraska Cornhuskers vs Mount St. Mary's Mountaineers",
+    "league": "NCAA Men's Basketball",
     "category": "basketball",
-    "date": 1797534000000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "LDLC ASVEL Villeurbanne",
-        "badge": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png"
-      },
-      "away": {
-        "name": "Dubai Basketball",
-        "badge": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-el-E2026-179",
-    "title": "Bayern Munich vs Panathinaikos",
-    "league": "EuroLeague",
-    "category": "basketball",
-    "date": 1797620400000,
+    "date": 1797552000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "FC Bayern Munich",
-        "badge": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png"
+        "name": "Nebraska Cornhuskers",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+        "color": ""
       },
       "away": {
-        "name": "Panathinaikos AKTOR Athens",
-        "badge": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png"
+        "name": "Mount St. Mary's Mountaineers",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png",
+        "color": ""
       }
     },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-17/msm-neb/playlist.m3u8?tk=_wD06U5ywGkm6eVgiCwDHQ&e=1797593079|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910142",
-    "title": "Minnesota Timberwolves vs Los Angeles Lakers",
+    "matchId": "espn-401910139",
+    "title": "Toronto Raptors vs Golden State Warriors",
     "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1797642000000,
+    "date": 1797638400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Minnesota Timberwolves",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+        "name": "Toronto Raptors",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
         "color": ""
       },
       "away": {
-        "name": "Los Angeles Lakers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "name": "Golden State Warriors",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-18/lal-min/playlist.m3u8?tk=gl8PjU_cA1rtOjUZ3ZCC3A&e=1797579327|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-18/gs-tor/playlist.m3u8?tk=_6_DU9HzR0w7ST4Cj82C_w&e=1797593085|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-185",
-    "title": "Virtus Bologna vs Real Madrid",
+    "matchId": "mm-el-E2026-181",
+    "title": "Besiktas vs Fenerbahce",
     "league": "EuroLeague",
     "category": "basketball",
-    "date": 1797967800000,
+    "date": 1797958800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Virtus Bologna",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
+        "name": "Besiktas Fuzul Istanbul",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png"
       },
       "away": {
-        "name": "Real Madrid",
-        "badge": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png"
+        "name": "Fenerbahce Tarfin Istanbul",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png"
       }
     },
     "hlsUrl": "",
