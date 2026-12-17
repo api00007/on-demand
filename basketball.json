@@ -1,81 +1,63 @@
 [
   {
-    "matchId": "espn-401915912",
-    "title": "UCLA Bruins vs Duke Blue Devils",
-    "league": "NCAA Women's Basketball",
+    "matchId": "espn-401875330",
+    "title": "New Zealand Breakers vs Tasmania JackJumpers",
+    "league": "National Basketball League",
     "category": "basketball",
-    "date": 1797465600000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "UCLA Bruins",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Duke Blue Devils",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-el-E2026-171",
-    "title": "Hapoel TLV vs Zalgiris",
-    "league": "EuroLeague",
-    "category": "basketball",
-    "date": 1797530400000,
+    "date": 1797575400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Hapoel IBI Tel Aviv",
-        "badge": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png"
+        "name": "New Zealand Breakers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/nzl.png",
+        "color": ""
       },
       "away": {
-        "name": "Zalgiris Kaunas",
-        "badge": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png"
+        "name": "Tasmania JackJumpers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/tas.png",
+        "color": ""
       }
     },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nbl/2026-12-18/nzl-tas/playlist.m3u8?tk=pq73Sf0OJ64pAZjexKjzzw&e=1797533828|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-178",
-    "title": "FC Barcelona vs Virtus Bologna",
-    "league": "EuroLeague",
+    "matchId": "espn-401910141",
+    "title": "Milwaukee Bucks vs Phoenix Suns",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1797623100000,
+    "date": 1797642000000,
     "status": "upcoming",
     "teams": {
       "home": {
+        "name": "Milwaukee Bucks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Phoenix Suns",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-18/phx-mil/playlist.m3u8?tk=zxzPshi3zKZo8Wlfn1vCcg&e=1797533834|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-183",
+    "title": "LDLC ASVEL vs FC Barcelona",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1797966000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "LDLC ASVEL Villeurbanne",
+        "badge": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png"
+      },
+      "away": {
         "name": "FC Barcelona",
         "badge": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png"
-      },
-      "away": {
-        "name": "Virtus Bologna",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-el-E2026-189",
-    "title": "Maccabi vs Anadolu Efes",
-    "league": "EuroLeague",
-    "category": "basketball",
-    "date": 1798052700000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Maccabi Rapyd Tel Aviv",
-        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
-      },
-      "away": {
-        "name": "Anadolu Efes Istanbul",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png"
       }
     },
     "hlsUrl": "",
