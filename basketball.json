@@ -1,61 +1,83 @@
 [
   {
-    "matchId": "mm-el-E2026-176",
-    "title": "Anadolu Efes vs Milan",
+    "matchId": "mm-el-E2026-177",
+    "title": "Baskonia vs Paris",
     "league": "EuroLeague",
     "category": "basketball",
-    "date": 1797615000000,
+    "date": 1797622200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Anadolu Efes Istanbul",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png"
+        "name": "Kosner Baskonia Vitoria-Gasteiz",
+        "badge": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png"
       },
       "away": {
-        "name": "Armani Olimpia Milan",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png"
+        "name": "Paris Basketball",
+        "badge": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910135",
-    "title": "Washington Wizards vs New York Knicks",
+    "matchId": "espn-401910134",
+    "title": "Miami Heat vs LA Clippers",
     "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1797638400000,
+    "date": 1797642000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Washington Wizards",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+        "name": "Miami Heat",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
         "color": ""
       },
       "away": {
-        "name": "New York Knicks",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+        "name": "LA Clippers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-18/ny-wsh/playlist.m3u8?tk=0hpg8pxrR9CT3gIbbJEHbg&e=1797611203|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-18/lac-mia/playlist.m3u8?tk=rNgIeroc45dUDXcYLKf1CA&e=1797634756|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-au-nbl-401875341",
-    "title": "South East Melbourne Phoenix vs Sydney Kings",
-    "league": "NBL",
+    "matchId": "espn-401910147",
+    "title": "Dallas Mavericks vs Chicago Bulls",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1797670800000,
+    "date": 1797728400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "South East Melbourne Phoenix",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png"
+        "name": "Dallas Mavericks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+        "color": ""
       },
       "away": {
-        "name": "Sydney Kings",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/syd.png"
+        "name": "Chicago Bulls",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-19/chi-dal/playlist.m3u8?tk=DK8IUcO5Mw5B88DoUVzeiw&e=1797634761|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-190",
+    "title": "Milan vs Paris",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1798054200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Armani Olimpia Milan",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png"
+      },
+      "away": {
+        "name": "Paris Basketball",
+        "badge": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png"
       }
     },
     "hlsUrl": "",
