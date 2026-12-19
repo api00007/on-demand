@@ -1,24 +1,46 @@
 [
   {
-    "matchId": "espn-401910137",
-    "title": "Brooklyn Nets vs Orlando Magic",
-    "league": "National Basketball Association",
+    "matchId": "tsdb-2586170",
+    "title": "Parma Basket vs PBC CSKA Moscow",
+    "league": "Russian VTB United League",
     "category": "basketball",
-    "date": 1797640200000,
+    "date": 1797688800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Brooklyn Nets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+        "name": "Parma Basket",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/sz7v4w1680700679.png",
         "color": ""
       },
       "away": {
-        "name": "Orlando Magic",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "name": "PBC CSKA Moscow",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/dzmymh1680700687.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-18/orl-bkn/playlist.m3u8?tk=IMGa3g4i2F4LKjku1nEi_w&e=1797682522|Referer=https://ondemand.st",
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2593789",
+    "title": "KD Hopsi Polzela vs KK Šenčur",
+    "league": "Slovenian Basketball League",
+    "category": "basketball",
+    "date": 1797706800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "KD Hopsi Polzela",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/4cjcve1637890651.png",
+        "color": ""
+      },
+      "away": {
+        "name": "KK Šenčur",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/s12nem1637890646.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
@@ -40,24 +62,68 @@
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-19/por-cha/playlist.m3u8?tk=F5vzHYdjxmOsHmunsTA-dA&e=1797682528|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-19/por-cha/playlist.m3u8?tk=gEpPTjC5vcQsGKjuVAThSQ&e=1797703168|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-189",
-    "title": "Maccabi vs Anadolu Efes",
-    "league": "EuroLeague",
+    "matchId": "tsdb-2621793",
+    "title": "Clemson vs Cincinnati",
+    "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1798052700000,
+    "date": 1797732000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Maccabi Rapyd Tel Aviv",
-        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
+        "name": "Clemson",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/cz6f3x1581621548.png",
+        "color": ""
       },
       "away": {
-        "name": "Anadolu Efes Istanbul",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png"
+        "name": "Cincinnati",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/eqeebf1581621621.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401910153",
+    "title": "Miami Heat vs Sacramento Kings",
+    "league": "National Basketball Association",
+    "category": "basketball",
+    "date": 1797807600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Miami Heat",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Sacramento Kings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-20/sac-mia/playlist.m3u8?tk=l76fPEytyEBSYe9zIL2ztg&e=1797703180|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-185",
+    "title": "Virtus Bologna vs Real Madrid",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1797967800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Virtus Bologna",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
+      },
+      "away": {
+        "name": "Real Madrid",
+        "badge": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png"
       }
     },
     "hlsUrl": "",

@@ -1,24 +1,46 @@
 [
   {
-    "matchId": "espn-401873127",
-    "title": "Washington Commanders vs Atlanta Falcons",
-    "league": "National Football League",
+    "matchId": "espn-401874298",
+    "title": "Miami Hurricanes vs Texas Tech Red Raiders",
+    "league": "NCAA - Football",
     "category": "american-football",
-    "date": 1797789600000,
+    "date": 1797726600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Washington Commanders",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+        "name": "Miami Hurricanes",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
         "color": ""
       },
       "away": {
-        "name": "Atlanta Falcons",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+        "name": "Texas Tech Red Raiders",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-20/atl-wsh/playlist.m3u8?tk=fCiGJz4woohefCAEWzKTgw&e=1797682540|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cfb/2026-12-19/ttu-mia/playlist.m3u8?tk=e6G743R_cYf9WE9_dUek3Q&e=1797703192|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401873138",
+    "title": "Minnesota Vikings vs Detroit Lions",
+    "league": "National Football League",
+    "category": "american-football",
+    "date": 1797816000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Minnesota Vikings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Detroit Lions",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-20/det-min/playlist.m3u8?tk=FmEhezhEf0PWDRlrrT-Yuw&e=1797703198|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]
