@@ -1,42 +1,20 @@
 [
   {
-    "matchId": "espn-401909703",
-    "title": "Florida State Seminoles vs Houston Cougars",
-    "league": "NCAA Men's Basketball",
-    "category": "basketball",
-    "date": 1797789600000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Florida State Seminoles",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Houston Cougars",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-20/hou-fsu/playlist.m3u8?tk=nbBJVRXIkndOofT6rgnLuw&e=1797825557|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2628875",
-    "title": "Virginia vs Connecticut",
+    "matchId": "tsdb-2621827",
+    "title": "Florida Atlantic vs Colorado State",
     "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1797796800000,
+    "date": 1797807600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Virginia",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/5j3i9s1641184436.png",
+        "name": "Florida Atlantic",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/gpobd21581953772.png",
         "color": ""
       },
       "away": {
-        "name": "Connecticut",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/qevub71581687404.png",
+        "name": "Colorado State",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/vrq97w1581687256.png",
         "color": ""
       }
     },
@@ -44,67 +22,47 @@
     "sdUrl": ""
   },
   {
-    "matchId": "tsdb-2653210",
-    "title": "Oklahoma City Blue vs Cleveland Charge",
-    "league": "NBA G League",
-    "category": "basketball",
-    "date": 1797813000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Oklahoma City Blue",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8shal31677249463.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Cleveland Charge",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/c1vrr11761917641.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401910161",
-    "title": "Orlando Magic vs Sacramento Kings",
+    "matchId": "espn-401910159",
+    "title": "Charlotte Hornets vs Philadelphia 76ers",
     "league": "National Basketball Association",
     "category": "basketball",
     "date": 1797897600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Orlando Magic",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "name": "Charlotte Hornets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
         "color": ""
       },
       "away": {
-        "name": "Sacramento Kings",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "name": "Philadelphia 76ers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-21/sac-orl/playlist.m3u8?tk=7xLuaEM3RX3Bzvl1Lt-cFA&e=1797825574|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-21/phi-cha/playlist.m3u8?tk=UDLxoI39ITZuw5O1k8c6pw&e=1797839741|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-181",
-    "title": "Besiktas vs Fenerbahce",
-    "league": "EuroLeague",
+    "matchId": "espn-401910168",
+    "title": "LA Clippers vs Denver Nuggets",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1797958800000,
+    "date": 1797910200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Besiktas Fuzul Istanbul",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png"
+        "name": "LA Clippers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+        "color": ""
       },
       "away": {
-        "name": "Fenerbahce Tarfin Istanbul",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png"
+        "name": "Denver Nuggets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "color": ""
       }
     },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-21/den-lac/playlist.m3u8?tk=EzGYOJ6gar5q_ubyGTIXig&e=1797839747|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]
