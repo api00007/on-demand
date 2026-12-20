@@ -18,47 +18,25 @@
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-20/hou-fsu/playlist.m3u8?tk=vXdoJT7l4-QOiS4a6nb-gg&e=1797806311|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-20/hou-fsu/playlist.m3u8?tk=nbBJVRXIkndOofT6rgnLuw&e=1797825557|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910151",
-    "title": "Memphis Grizzlies vs Phoenix Suns",
-    "league": "National Basketball Association",
+    "matchId": "tsdb-2628875",
+    "title": "Virginia vs Connecticut",
+    "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1797800400000,
+    "date": 1797796800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Memphis Grizzlies",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "name": "Virginia",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/5j3i9s1641184436.png",
         "color": ""
       },
       "away": {
-        "name": "Phoenix Suns",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-20/phx-mem/playlist.m3u8?tk=jvj19_17S81CmZTRMS6QoQ&e=1797806317|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2653211",
-    "title": "Capitanes de Ciudad de México vs Wisconsin Herd",
-    "league": "NBA G League",
-    "category": "basketball",
-    "date": 1797816600000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Capitanes de Ciudad de México",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0in23p1629982291.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Wisconsin Herd",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/eos6hi1550084525.png",
+        "name": "Connecticut",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/qevub71581687404.png",
         "color": ""
       }
     },
@@ -66,42 +44,64 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910164",
-    "title": "Minnesota Timberwolves vs Phoenix Suns",
-    "league": "National Basketball Association",
+    "matchId": "tsdb-2653210",
+    "title": "Oklahoma City Blue vs Cleveland Charge",
+    "league": "NBA G League",
     "category": "basketball",
-    "date": 1797901200000,
+    "date": 1797813000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Minnesota Timberwolves",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+        "name": "Oklahoma City Blue",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8shal31677249463.png",
         "color": ""
       },
       "away": {
-        "name": "Phoenix Suns",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+        "name": "Cleveland Charge",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/c1vrr11761917641.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-21/phx-min/playlist.m3u8?tk=Ec8w_duC71QFCor8Op5BtA&e=1797806329|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-186",
-    "title": "Crvena Zvezda vs Baskonia",
-    "league": "EuroLeague",
+    "matchId": "espn-401910161",
+    "title": "Orlando Magic vs Sacramento Kings",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1798052400000,
+    "date": 1797897600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Crvena Zvezda Meridianbet Belgrade",
-        "badge": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png"
+        "name": "Orlando Magic",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "color": ""
       },
       "away": {
-        "name": "Kosner Baskonia Vitoria-Gasteiz",
-        "badge": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png"
+        "name": "Sacramento Kings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-21/sac-orl/playlist.m3u8?tk=7xLuaEM3RX3Bzvl1Lt-cFA&e=1797825574|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-181",
+    "title": "Besiktas vs Fenerbahce",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1797958800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Besiktas Fuzul Istanbul",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png"
+      },
+      "away": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png"
       }
     },
     "hlsUrl": "",
