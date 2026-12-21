@@ -1,90 +1,88 @@
 [
   {
-    "matchId": "tsdb-2564134",
-    "title": "GTK Gliwice vs Anwil",
-    "league": "Polish Basketball League",
-    "category": "basketball",
-    "date": 1797872400000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "GTK Gliwice",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/q4zafk1571951230.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Anwil",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/1pwmnz1571938276.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401909692",
-    "title": "Duke Blue Devils vs Texas Tech Red Raiders",
-    "league": "NCAA Men's Basketball",
+    "matchId": "espn-401910159",
+    "title": "Charlotte Hornets vs Philadelphia 76ers",
+    "league": "National Basketball Association",
     "category": "basketball",
     "date": 1797897600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Duke Blue Devils",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+        "name": "Charlotte Hornets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
         "color": ""
       },
       "away": {
-        "name": "Texas Tech Red Raiders",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+        "name": "Philadelphia 76ers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-21/ttu-duke/playlist.m3u8?tk=fShYXdsfCdQGTiu3WthXbw&e=1797900184|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-21/phi-cha/playlist.m3u8?tk=Wfv86w1fulimR5mdDcPv9Q&e=1797931824|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401875331",
-    "title": "New Zealand Breakers vs Brisbane Bullets",
-    "league": "National Basketball League",
-    "category": "basketball",
-    "date": 1797921000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "New Zealand Breakers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/nzl.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Brisbane Bullets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nbl/2026-12-22/nzl-bri/playlist.m3u8?tk=Vl3zsjPYuwXARm1BdrtW-g&e=1797900190|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401926775",
-    "title": "USC Trojans vs Western Michigan Broncos",
+    "matchId": "espn-401909748",
+    "title": "Arizona Wildcats vs Northern Illinois Huskies",
     "league": "NCAA Men's Basketball",
     "category": "basketball",
-    "date": 1797994800000,
+    "date": 1797904800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "USC Trojans",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+        "name": "Arizona Wildcats",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
         "color": ""
       },
       "away": {
-        "name": "Western Michigan Broncos",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
+        "name": "Northern Illinois Huskies",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-22/wmu-usc/playlist.m3u8?tk=0fLtOTMcyF_ZnlOip9U33A&e=1797900196|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-21/niu-ariz/playlist.m3u8?tk=gQzt1tY3vZwR553xuyApsg&e=1797931830|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401910169",
+    "title": "Washington Wizards vs Toronto Raptors",
+    "league": "National Basketball Association",
+    "category": "basketball",
+    "date": 1797984000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Washington Wizards",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-22/tor-wsh/playlist.m3u8?tk=l5khnrzMt4ZLiS4OPr1-NQ&e=1797931836|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-191",
+    "title": "Hapoel TLV vs Maccabi",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1798570800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Hapoel IBI Tel Aviv",
+        "badge": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png"
+      },
+      "away": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
+      }
+    },
+    "hlsUrl": "",
     "sdUrl": ""
   }
 ]
