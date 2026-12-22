@@ -1,59 +1,197 @@
 [
   {
-    "matchId": "mm-own-291f1257ff",
-    "title": "Chelsea vs Aston Villa",
-    "league": "Premier League",
+    "matchId": "tsdb-2646414",
+    "title": "Konyaspor vs Ümraniyespor",
+    "league": "Turkish Cup",
     "category": "football",
-    "date": 1797883200000,
-    "status": "live",
+    "date": 1797939000000,
+    "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Chelsea",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+        "name": "Konyaspor",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/rxwptr1448203413.png",
+        "color": ""
       },
       "away": {
-        "name": "Aston Villa",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+        "name": "Ümraniyespor",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/wpi9qz1580847576.png",
+        "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-21/che-avl/playlist.m3u8?tk=WiQqepobYr10yWcJgeRoDA&e=1797931793|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-68c3307015",
-    "title": "Athletic Club vs Real Betis",
-    "league": "LaLiga",
+    "matchId": "tsdb-2646421",
+    "title": "Kasımpaşa vs Malatya Yeşilyurtspor",
+    "league": "Turkish Cup",
     "category": "football",
-    "date": 1797883200000,
-    "status": "live",
+    "date": 1797946200000,
+    "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Athletic Club",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+        "name": "Kasımpaşa",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/uryxtp1448203236.png",
+        "color": ""
       },
       "away": {
-        "name": "Real Betis",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
+        "name": "Malatya Yeşilyurtspor",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/11xo0t1792685017.png",
+        "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/laliga/2026-12-21/ath-bet/playlist.m3u8?tk=i2mtssiX0qe09rZh_fbYRA&e=1797931794|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-9e688d44f1",
-    "title": "FC Famalicao vs FC Porto",
-    "league": "Primeira Liga",
+    "matchId": "tsdb-2561181",
+    "title": "Asyut Petroleum vs ENPPI",
+    "league": "Egyptian Premier League",
     "category": "football",
-    "date": 1797885900000,
-    "status": "live",
+    "date": 1797951600000,
+    "status": "upcoming",
     "teams": {
       "home": {
-        "name": "FC Famalicao",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png"
+        "name": "Asyut Petroleum",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
+        "color": ""
       },
       "away": {
-        "name": "FC Porto",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
+        "name": "ENPPI",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2646427",
+    "title": "Adana 01 vs Amed",
+    "league": "Turkish Cup",
+    "category": "football",
+    "date": 1797951600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Adana 01",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/rz3a2s1791152864.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Amed",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/4fqdgh1783788571.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2646413",
+    "title": "İstanbul Başakşehir vs Bursaspor",
+    "league": "Turkish Cup",
+    "category": "football",
+    "date": 1797953400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "İstanbul Başakşehir",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/895mqt1685993958.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Bursaspor",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/uyptpr1448199354.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2646415",
+    "title": "Fenerbahçe vs Erzincanspor",
+    "league": "Turkish Cup",
+    "category": "football",
+    "date": 1797960600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Fenerbahçe",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/twxxvs1448199691.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Erzincanspor",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/6ne1ga1791153177.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2513056",
+    "title": "União de Leiria vs Felgueiras",
+    "league": "Portuguese LigaPro",
+    "category": "football",
+    "date": 1797962400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "União de Leiria",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/bd9ohv1719887142.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Felgueiras",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/yt6cw41720545499.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2561182",
+    "title": "Ghazl El Mahalla vs Al-Mokawloon al-Arab",
+    "league": "Egyptian Premier League",
+    "category": "football",
+    "date": 1797962400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Ghazl El Mahalla",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Al-Mokawloon al-Arab",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2561183",
+    "title": "National Bank of Egypt vs El Qanah",
+    "league": "Egyptian Premier League",
+    "category": "football",
+    "date": 1797962400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "National Bank of Egypt",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png",
+        "color": ""
+      },
+      "away": {
+        "name": "El Qanah",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png",
+        "color": ""
       }
     },
     "hlsUrl": "",
@@ -74,6 +212,94 @@
       "away": {
         "name": "Académico de Viseu",
         "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401936562",
+    "title": "Barnet vs Leicester City",
+    "league": "English EFL Trophy",
+    "category": "football",
+    "date": 1797966000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Barnet",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Leicester City",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401936573",
+    "title": "Luton Town vs Crystal Palace U21",
+    "league": "English EFL Trophy",
+    "category": "football",
+    "date": 1797966000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Luton Town",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/301.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Crystal Palace U21",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21033.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401936575",
+    "title": "Notts County vs Blackpool",
+    "league": "English EFL Trophy",
+    "category": "football",
+    "date": 1797966000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Notts County",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Blackpool",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401936555",
+    "title": "Wycombe Wanderers vs Arsenal U21",
+    "league": "English EFL Trophy",
+    "category": "football",
+    "date": 1797966000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Wycombe Wanderers",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Arsenal U21",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/19299.png",
+        "color": ""
       }
     },
     "hlsUrl": "",
@@ -120,6 +346,28 @@
     "sdUrl": ""
   },
   {
+    "matchId": "tsdb-2650091",
+    "title": "América Femenil vs Monterrey Femenil",
+    "league": "Mexican Liga Femenil",
+    "category": "football",
+    "date": 1797991200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "América Femenil",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/1vju4y1785170271.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Monterrey Femenil",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/jbaxdy1728382407.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
     "matchId": "mm-own-44d536a435",
     "title": "Aston Villa vs Leeds United",
     "league": "Premier League",
@@ -136,7 +384,7 @@
         "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-26/avl-lee/playlist.m3u8?tk=490W0iucZ6rCX53OBlCYcw&e=1797931796|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-26/avl-lee/playlist.m3u8?tk=cKTkgI3q0DipSqdMarfnPw&e=1797951910|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
@@ -196,7 +444,7 @@
         "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-26/eve-sun/playlist.m3u8?tk=9I760KEBY5kBC-8p9N2OWQ&e=1797931798|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-26/eve-sun/playlist.m3u8?tk=F5iLSDsDsT6GI1OjAiUU5g&e=1797951912|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
@@ -216,7 +464,7 @@
         "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-26/ful-bha/playlist.m3u8?tk=9I760KEBY5kBC-8p9N2OWQ&e=1797931798|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-26/ful-bha/playlist.m3u8?tk=F5iLSDsDsT6GI1OjAiUU5g&e=1797951912|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
@@ -236,7 +484,7 @@
         "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-26/ips-bre/playlist.m3u8?tk=ju6KqFK46eRmT6SNXheyyA&e=1797931799|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-26/ips-bre/playlist.m3u8?tk=X8vQo0YoOOwhzpPLgCPJcA&e=1797951918|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
@@ -256,7 +504,7 @@
         "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-26/tot-bou/playlist.m3u8?tk=ju6KqFK46eRmT6SNXheyyA&e=1797931799|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-26/tot-bou/playlist.m3u8?tk=X8vQo0YoOOwhzpPLgCPJcA&e=1797951918|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
@@ -460,186 +708,6 @@
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-9a24ed55a9",
-    "title": "Bradford City vs Stockport County",
-    "league": "League One",
-    "category": "football",
-    "date": 1798297200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Bradford City",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png"
-      },
-      "away": {
-        "name": "Stockport County",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/400.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-c335072bd1",
-    "title": "Doncaster Rovers vs Wigan Athletic",
-    "league": "League One",
-    "category": "football",
-    "date": 1798297200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Doncaster Rovers",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/279.png"
-      },
-      "away": {
-        "name": "Wigan Athletic",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/350.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-9c3c9a4580",
-    "title": "Huddersfield Town vs Blackpool",
-    "league": "League One",
-    "category": "football",
-    "date": 1798297200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Huddersfield Town",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/335.png"
-      },
-      "away": {
-        "name": "Blackpool",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-71a40ea495",
-    "title": "Leicester City vs AFC Wimbledon",
-    "league": "League One",
-    "category": "football",
-    "date": 1798297200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Leicester City",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png"
-      },
-      "away": {
-        "name": "AFC Wimbledon",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3802.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-eb036313dc",
-    "title": "Luton Town vs Bromley",
-    "league": "League One",
-    "category": "football",
-    "date": 1798297200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Luton Town",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/301.png"
-      },
-      "away": {
-        "name": "Bromley",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3129.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-ea61dc91ff",
-    "title": "Mansfield Town vs Barnsley",
-    "league": "League One",
-    "category": "football",
-    "date": 1798297200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Mansfield Town",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/304.png"
-      },
-      "away": {
-        "name": "Barnsley",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-e4a09382b5",
-    "title": "Milton Keynes Dons vs Leyton Orient",
-    "league": "League One",
-    "category": "football",
-    "date": 1798297200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Milton Keynes Dons",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/390.png"
-      },
-      "away": {
-        "name": "Leyton Orient",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-eccb5d10a7",
-    "title": "Notts County vs Cambridge United",
-    "league": "League One",
-    "category": "football",
-    "date": 1798297200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Notts County",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png"
-      },
-      "away": {
-        "name": "Cambridge United",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/351.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-2b510ca51f",
-    "title": "Oxford United vs Plymouth Argyle",
-    "league": "League One",
-    "category": "football",
-    "date": 1798297200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Oxford United",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/311.png"
-      },
-      "away": {
-        "name": "Plymouth Argyle",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/307.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
     "matchId": "mm-own-e70c135408",
     "title": "Peterborough United vs Wycombe Wanderers",
     "league": "League One",
@@ -660,43 +728,83 @@
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-80f273f271",
-    "title": "Crawley Town vs Gillingham",
-    "league": "League Two",
+    "matchId": "mm-own-61f39e57f6",
+    "title": "Hull City vs Liverpool",
+    "league": "Premier League",
     "category": "football",
-    "date": 1798297200000,
+    "date": 1798306200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Crawley Town",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png"
+        "name": "Hull City",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
       },
       "away": {
-        "name": "Gillingham",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png"
+        "name": "Liverpool",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-26/hul-liv/playlist.m3u8?tk=I_VqSg4hqRpF_f1aYdwz4Q&e=1797951933|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-a01ecdde30",
+    "title": "Derby County vs Sheffield United",
+    "league": "Championship",
+    "category": "football",
+    "date": 1798573500000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Derby County",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png"
+      },
+      "away": {
+        "name": "Sheffield United",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-14945ba1d7",
-    "title": "Crystal Palace vs Arsenal",
-    "league": "Premier League",
+    "matchId": "mm-own-68dccf891a",
+    "title": "Stockport County vs Huddersfield Town",
+    "league": "League One",
     "category": "football",
-    "date": 1798398000000,
+    "date": 1798573500000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Crystal Palace",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+        "name": "Stockport County",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/400.png"
       },
       "away": {
-        "name": "Arsenal",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+        "name": "Huddersfield Town",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/335.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-27/cry-ars/playlist.m3u8?tk=LTeRdW3-VUI_XIlP9hGRkQ&e=1797931818|Referer=https://ondemand.st",
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-e1b704304c",
+    "title": "Birmingham City vs Cardiff City",
+    "league": "Championship",
+    "category": "football",
+    "date": 1798574400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Birmingham City",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png"
+      },
+      "away": {
+        "name": "Cardiff City",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
+      }
+    },
+    "hlsUrl": "",
     "sdUrl": ""
   }
 ]

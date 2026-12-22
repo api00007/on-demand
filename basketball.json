@@ -1,33 +1,11 @@
 [
   {
-    "matchId": "espn-401910159",
-    "title": "Charlotte Hornets vs Philadelphia 76ers",
-    "league": "National Basketball Association",
-    "category": "basketball",
-    "date": 1797897600000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Charlotte Hornets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Philadelphia 76ers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-21/phi-cha/playlist.m3u8?tk=Wfv86w1fulimR5mdDcPv9Q&e=1797931824|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
     "matchId": "espn-401909748",
     "title": "Arizona Wildcats vs Northern Illinois Huskies",
     "league": "NCAA Men's Basketball",
     "category": "basketball",
     "date": 1797904800000,
-    "status": "upcoming",
+    "status": "live",
     "teams": {
       "home": {
         "name": "Arizona Wildcats",
@@ -40,46 +18,92 @@
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-21/niu-ariz/playlist.m3u8?tk=gQzt1tY3vZwR553xuyApsg&e=1797931830|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-21/niu-ariz/playlist.m3u8?tk=XXo2h5WfWdNHLkOxKC_u_w&e=1797951957|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910169",
-    "title": "Washington Wizards vs Toronto Raptors",
-    "league": "National Basketball Association",
+    "matchId": "tsdb-2525237",
+    "title": "Bamberg Baskets vs Peristeri BC",
+    "league": "Basketball Champions League",
     "category": "basketball",
-    "date": 1797984000000,
+    "date": 1797960600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Washington Wizards",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+        "name": "Bamberg Baskets",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/rs1gjz1714562746.png",
         "color": ""
       },
       "away": {
-        "name": "Toronto Raptors",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+        "name": "Peristeri BC",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/8akygu1764154144.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-22/tor-wsh/playlist.m3u8?tk=l5khnrzMt4ZLiS4OPr1-NQ&e=1797931836|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-191",
-    "title": "Hapoel TLV vs Maccabi",
-    "league": "EuroLeague",
+    "matchId": "tsdb-2596108",
+    "title": "Syracuse vs Binghamton",
+    "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1798570800000,
+    "date": 1797973200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Hapoel IBI Tel Aviv",
-        "badge": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png"
+        "name": "Syracuse",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0y48xp1584716205.png",
+        "color": ""
       },
       "away": {
-        "name": "Maccabi Rapyd Tel Aviv",
-        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
+        "name": "Binghamton",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/cd219p1641186635.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2621889",
+    "title": "BYU vs La Salle",
+    "league": "NCAA Division I Basketball Mens",
+    "category": "basketball",
+    "date": 1797991200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "BYU",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/br11ek1641184990.png",
+        "color": ""
+      },
+      "away": {
+        "name": "La Salle",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/g3ojxo1583328447.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-22/las-byu/playlist.m3u8?tk=iimwIpFNqWx9bYwrq33RUg&e=1797951975|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401910217",
+    "title": "Portland Trail Blazers vs Brooklyn Nets",
+    "league": "National Basketball Association",
+    "category": "basketball",
+    "date": 1798599600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Portland Trail Blazers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Brooklyn Nets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+        "color": ""
       }
     },
     "hlsUrl": "",
