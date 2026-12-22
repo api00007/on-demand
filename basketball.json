@@ -1,88 +1,86 @@
 [
   {
-    "matchId": "tsdb-2653218",
-    "title": "Westchester Knicks vs Texas Legends",
-    "league": "NBA G League",
-    "category": "basketball",
-    "date": 1797964200000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Westchester Knicks",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/q7aory1526836555.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Texas Legends",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/trdln41573339276.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401909794",
-    "title": "Kansas Jayhawks vs Indiana State Sycamores",
+    "matchId": "espn-401925759",
+    "title": "Michigan State Spartans vs Oakland Golden Grizzlies",
     "league": "NCAA Men's Basketball",
     "category": "basketball",
     "date": 1797980400000,
-    "status": "upcoming",
+    "status": "live",
     "teams": {
       "home": {
-        "name": "Kansas Jayhawks",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
+        "name": "Michigan State Spartans",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
         "color": ""
       },
       "away": {
-        "name": "Indiana State Sycamores",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/282.png",
+        "name": "Oakland Golden Grizzlies",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2473.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-22/inst-ku/playlist.m3u8?tk=3KvXC2U4Vw8PB8E-with0g&e=1798008862|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-22/oak-msu/playlist.m3u8?tk=CINweveXmI_2nvcYxMQ90A&e=1798026192|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-188",
-    "title": "Zalgiris vs Valencia",
+    "matchId": "mm-el-E2026-187",
+    "title": "Dubai vs Panathinaikos",
     "league": "EuroLeague",
     "category": "basketball",
-    "date": 1798048800000,
+    "date": 1798041600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Zalgiris Kaunas",
-        "badge": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png"
+        "name": "Dubai Basketball",
+        "badge": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png"
       },
       "away": {
-        "name": "Valencia Basket",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHL/bc3e00b2-fea4-40be-a7ec-1e633129bde3.png"
+        "name": "Panathinaikos AKTOR Athens",
+        "badge": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910182",
-    "title": "New Orleans Pelicans vs Oklahoma City Thunder",
+    "matchId": "espn-401910180",
+    "title": "Memphis Grizzlies vs Toronto Raptors",
     "league": "National Basketball Association",
     "category": "basketball",
     "date": 1798074000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "New Orleans Pelicans",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+        "name": "Memphis Grizzlies",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "color": ""
       },
       "away": {
-        "name": "Oklahoma City Thunder",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+        "name": "Toronto Raptors",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-23/okc-no/playlist.m3u8?tk=gkIdbslFgx0SzA9bE7XbOQ&e=1798008874|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-23/tor-mem/playlist.m3u8?tk=bu5BwiM8_TgmdUud-7K6KA&e=1798026204|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-196",
+    "title": "LDLC ASVEL vs Olympiacos",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1798657200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "LDLC ASVEL Villeurbanne",
+        "badge": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png"
+      },
+      "away": {
+        "name": "Olympiacos Piraeus",
+        "badge": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png"
+      }
+    },
+    "hlsUrl": "",
     "sdUrl": ""
   }
 ]
