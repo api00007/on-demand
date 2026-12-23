@@ -1,24 +1,46 @@
 [
   {
-    "matchId": "espn-401873151",
-    "title": "New York Jets vs New England Patriots",
+    "matchId": "espn-401873141",
+    "title": "Chicago Bears vs Green Bay Packers",
     "league": "National Football League",
     "category": "american-football",
-    "date": 1798394400000,
+    "date": 1798221600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "New York Jets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+        "name": "Chicago Bears",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
         "color": ""
       },
       "away": {
-        "name": "New England Patriots",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+        "name": "Green Bay Packers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-27/ne-nyj/playlist.m3u8?tk=E881dOfb_mHvu6ycwOJ2_A&e=1798026216|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-25/gb-chi/playlist.m3u8?tk=e2n-k7oORIm7JYDxsC7c6A&e=1798045916|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401873155",
+    "title": "Detroit Lions vs New York Giants",
+    "league": "National Football League",
+    "category": "american-football",
+    "date": 1798506900000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Detroit Lions",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+        "color": ""
+      },
+      "away": {
+        "name": "New York Giants",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-28/nyg-det/playlist.m3u8?tk=QTMTBqUUzNf7GgHQL1wu_A&e=1798045922|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]
