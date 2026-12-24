@@ -1,63 +1,41 @@
 [
   {
-    "matchId": "tsdb-2621898",
-    "title": "Butler vs Marquette",
-    "league": "NCAA Division I Basketball Mens",
-    "category": "basketball",
-    "date": 1798066800000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Butler",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/m9elun1581092918.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Marquette",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/258wvx1767527069.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401910184",
-    "title": "Los Angeles Lakers vs Denver Nuggets",
+    "matchId": "espn-401910185",
+    "title": "Sacramento Kings vs Dallas Mavericks",
     "league": "National Basketball Association",
     "category": "basketball",
     "date": 1798081200000,
-    "status": "upcoming",
+    "status": "live",
     "teams": {
       "home": {
-        "name": "Los Angeles Lakers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "name": "Sacramento Kings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
         "color": ""
       },
       "away": {
-        "name": "Denver Nuggets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "name": "Dallas Mavericks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-23/den-lal/playlist.m3u8?tk=tfyi7ba6cvqzO7C8KfAvTQ&e=1798113621|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-23/dal-sac/playlist.m3u8?tk=M7CnITTVxmTMmW_BCD_ZGg&e=1798134807|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-200",
-    "title": "Paris vs Crvena Zvezda",
+    "matchId": "mm-el-E2026-195",
+    "title": "Real Madrid vs Dubai",
     "league": "EuroLeague",
     "category": "basketball",
-    "date": 1798659900000,
+    "date": 1798574400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Paris Basketball",
-        "badge": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png"
+        "name": "Real Madrid",
+        "badge": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png"
       },
       "away": {
-        "name": "Crvena Zvezda Meridianbet Belgrade",
-        "badge": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png"
+        "name": "Dubai Basketball",
+        "badge": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png"
       }
     },
     "hlsUrl": "",
