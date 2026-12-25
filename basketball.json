@@ -1,44 +1,46 @@
 [
   {
-    "matchId": "espn-401910191",
-    "title": "Orlando Magic vs Toronto Raptors",
-    "league": "National Basketball Association",
+    "matchId": "tsdb-2586174",
+    "title": "Parma Basket vs PBC MBA Moscow",
+    "league": "Russian VTB United League",
     "category": "basketball",
-    "date": 1798329600000,
+    "date": 1798209000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Orlando Magic",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "name": "Parma Basket",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/sz7v4w1680700679.png",
         "color": ""
       },
       "away": {
-        "name": "Toronto Raptors",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+        "name": "PBC MBA Moscow",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/pgufdj1680700705.png",
         "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-26/tor-orl/playlist.m3u8?tk=m8odKboCeF_7qugf72a5Lw&e=1798220526|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-el-E2026-194",
-    "title": "Partizan vs Zalgiris",
-    "league": "EuroLeague",
-    "category": "basketball",
-    "date": 1798573500000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Partizan Mozzart Bet Belgrade",
-        "badge": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png"
-      },
-      "away": {
-        "name": "Zalgiris Kaunas",
-        "badge": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png"
       }
     },
     "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401910193",
+    "title": "Dallas Mavericks vs Phoenix Suns",
+    "league": "National Basketball Association",
+    "category": "basketball",
+    "date": 1798333200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Dallas Mavericks",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Phoenix Suns",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-26/phx-dal/playlist.m3u8?tk=aJha16INKJQk-BDJaTf1QQ&e=1798247795|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]
