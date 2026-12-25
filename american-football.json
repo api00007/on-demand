@@ -1,46 +1,24 @@
 [
   {
-    "matchId": "espn-401873142",
-    "title": "Denver Broncos vs Buffalo Bills",
+    "matchId": "espn-401873150",
+    "title": "Miami Dolphins vs Los Angeles Chargers",
     "league": "National Football League",
     "category": "american-football",
-    "date": 1798234200000,
+    "date": 1798394400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Denver Broncos",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+        "name": "Miami Dolphins",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
         "color": ""
       },
       "away": {
-        "name": "Buffalo Bills",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+        "name": "Los Angeles Chargers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-25/buf-den/playlist.m3u8?tk=HvVjFWZ7oSjgRHJyV_Iu2A&e=1798247801|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401874426",
-    "title": "Oregon Ducks vs Houston Cougars",
-    "league": "NCAA - Football",
-    "category": "american-football",
-    "date": 1798596000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Oregon Ducks",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Houston Cougars",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cfb/2026-12-29/hou-ore/playlist.m3u8?tk=WQwzeReXblYynIGaAQgDLQ&e=1798247808|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-27/lac-mia/playlist.m3u8?tk=jU0f1soQMOW6x0zuTjkFCw&e=1798270683|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]

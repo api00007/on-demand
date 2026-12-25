@@ -1,46 +1,44 @@
 [
   {
-    "matchId": "tsdb-2586174",
-    "title": "Parma Basket vs PBC MBA Moscow",
-    "league": "Russian VTB United League",
+    "matchId": "espn-401875342",
+    "title": "Tasmania JackJumpers vs South East Melbourne Phoenix",
+    "league": "National Basketball League",
     "category": "basketball",
-    "date": 1798209000000,
+    "date": 1798273800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Parma Basket",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/sz7v4w1680700679.png",
+        "name": "Tasmania JackJumpers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/tas.png",
         "color": ""
       },
       "away": {
-        "name": "PBC MBA Moscow",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/pgufdj1680700705.png",
+        "name": "South East Melbourne Phoenix",
+        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png",
         "color": ""
       }
     },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nbl/2026-12-26/tas-pnx/playlist.m3u8?tk=8Z-8DuKCiP4pEwM0VjAtlw&e=1798270670|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910193",
-    "title": "Dallas Mavericks vs Phoenix Suns",
-    "league": "National Basketball Association",
+    "matchId": "mm-el-E2026-194",
+    "title": "Partizan vs Zalgiris",
+    "league": "EuroLeague",
     "category": "basketball",
-    "date": 1798333200000,
+    "date": 1798573500000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Dallas Mavericks",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "color": ""
+        "name": "Partizan Mozzart Bet Belgrade",
+        "badge": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png"
       },
       "away": {
-        "name": "Phoenix Suns",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-        "color": ""
+        "name": "Zalgiris Kaunas",
+        "badge": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-26/phx-dal/playlist.m3u8?tk=aJha16INKJQk-BDJaTf1QQ&e=1798247795|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   }
 ]
