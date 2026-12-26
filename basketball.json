@@ -1,66 +1,46 @@
 [
   {
-    "matchId": "tsdb-2660212",
-    "title": "KK Budućnost vs KK FMP",
-    "league": "Adriatic ABA League",
-    "category": "basketball",
-    "date": 1798306200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "KK Budućnost",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/lb6qrs1673366462.png",
-        "color": ""
-      },
-      "away": {
-        "name": "KK FMP",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/yym0r31673366500.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401910195",
-    "title": "Houston Rockets vs Oklahoma City Thunder",
+    "matchId": "espn-401910190",
+    "title": "Brooklyn Nets vs New Orleans Pelicans",
     "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1798403400000,
+    "date": 1798326000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Houston Rockets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+        "name": "Brooklyn Nets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
         "color": ""
       },
       "away": {
-        "name": "Oklahoma City Thunder",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+        "name": "New Orleans Pelicans",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-27/okc-hou/playlist.m3u8?tk=zbsqqqQyNMDqQvgbXulHCg&e=1798328169|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-26/no-bkn/playlist.m3u8?tk=m46LnYFFttxIc-mp5yc0eg&e=1798349347|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-191",
-    "title": "Hapoel TLV vs Maccabi",
-    "league": "EuroLeague",
+    "matchId": "espn-401910203",
+    "title": "Denver Nuggets vs Indiana Pacers",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1798570800000,
+    "date": 1798419600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Hapoel IBI Tel Aviv",
-        "badge": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png"
+        "name": "Denver Nuggets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "color": ""
       },
       "away": {
-        "name": "Maccabi Rapyd Tel Aviv",
-        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
+        "name": "Indiana Pacers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+        "color": ""
       }
     },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-27/ind-den/playlist.m3u8?tk=PMtxJnNWkZgAEWUU8SyAtg&e=1798349353|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]
