@@ -1,63 +1,63 @@
 [
   {
-    "matchId": "tsdb-2571850",
-    "title": "FC Barcelona Basquet vs Real Madrid Baloncesto",
-    "league": "Spanish Liga ACB",
+    "matchId": "espn-401910197",
+    "title": "Miami Heat vs Charlotte Hornets",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1798401600000,
+    "date": 1798412400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "FC Barcelona Basquet",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0tz26j1729097443.png",
+        "name": "Miami Heat",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
         "color": ""
       },
       "away": {
-        "name": "Real Madrid Baloncesto",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/g4ev2c1522175902.png",
+        "name": "Charlotte Hornets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
         "color": ""
       }
     },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-27/cha-mia/playlist.m3u8?tk=Q-EiXETEqa1Aix2FzhCIvQ&e=1798446495|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401911400",
-    "title": "Kentucky Wildcats vs Gardner-Webb Runnin' Bulldogs",
-    "league": "NCAA Men's Basketball",
+    "matchId": "espn-401910209",
+    "title": "Phoenix Suns vs Golden State Warriors",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1798502400000,
+    "date": 1798509600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Kentucky Wildcats",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+        "name": "Phoenix Suns",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
         "color": ""
       },
       "away": {
-        "name": "Gardner-Webb Runnin' Bulldogs",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png",
+        "name": "Golden State Warriors",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/gweb-uk/playlist.m3u8?tk=ECPPN2TBoGuSAhNOz5GpPQ&e=1798430214|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-28/gs-phx/playlist.m3u8?tk=6zxmwC0dCzEsLaCia7j2NQ&e=1798446501|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-195",
-    "title": "Real Madrid vs Dubai",
+    "matchId": "mm-el-E2026-200",
+    "title": "Paris vs Crvena Zvezda",
     "league": "EuroLeague",
     "category": "basketball",
-    "date": 1798574400000,
+    "date": 1798659900000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Real Madrid",
-        "badge": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png"
+        "name": "Paris Basketball",
+        "badge": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png"
       },
       "away": {
-        "name": "Dubai Basketball",
-        "badge": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png"
+        "name": "Crvena Zvezda Meridianbet Belgrade",
+        "badge": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png"
       }
     },
     "hlsUrl": "",
