@@ -1,42 +1,20 @@
 [
   {
-    "matchId": "espn-401875383",
-    "title": "Brisbane Bullets vs Cairns Taipans",
-    "league": "National Basketball League",
+    "matchId": "tsdb-2660213",
+    "title": "KK Krka vs Cibona Zagreb",
+    "league": "Adriatic ABA League",
     "category": "basketball",
-    "date": 1798351200000,
+    "date": 1798372800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Brisbane Bullets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
+        "name": "KK Krka",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/7igt5f1759230801.png",
         "color": ""
       },
       "away": {
-        "name": "Cairns Taipans",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nbl/2026-12-27/bri-cns/playlist.m3u8?tk=spCnVnCgcWl6pHp1dPz7vg&e=1798377402|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2584790",
-    "title": "BK NH Ostrava vs BK Děčín",
-    "league": "Czech NBL",
-    "category": "basketball",
-    "date": 1798386300000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "BK NH Ostrava",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/oadz3j1726917419.png",
-        "color": ""
-      },
-      "away": {
-        "name": "BK Děčín",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/5y46le1691232447.png",
+        "name": "Cibona Zagreb",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/6gmgox1673366440.png",
         "color": ""
       }
     },
@@ -44,42 +22,86 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910196",
-    "title": "Cleveland Cavaliers vs Washington Wizards",
+    "matchId": "tsdb-2599345",
+    "title": "Le Mans Sarthe Basket vs Cholet",
+    "league": "French LNB",
+    "category": "basketball",
+    "date": 1798392600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Le Mans Sarthe Basket",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/iouj5l1757607112.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Cholet",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/rjb2631570976454.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401910200",
+    "title": "Sacramento Kings vs Utah Jazz",
     "league": "National Basketball Association",
     "category": "basketball",
     "date": 1798412400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Cleveland Cavaliers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+        "name": "Sacramento Kings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
         "color": ""
       },
       "away": {
-        "name": "Washington Wizards",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+        "name": "Utah Jazz",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-27/wsh-cle/playlist.m3u8?tk=5PtMAIIgJo_cK9erXOr-aQ&e=1798377413|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-27/utah-sac/playlist.m3u8?tk=jFH4qvx5O6FnSbrR_N9Q2g&e=1798403090|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-191",
-    "title": "Hapoel TLV vs Maccabi",
-    "league": "EuroLeague",
+    "matchId": "espn-401910209",
+    "title": "Phoenix Suns vs Golden State Warriors",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1798570800000,
+    "date": 1798509600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Hapoel IBI Tel Aviv",
-        "badge": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png"
+        "name": "Phoenix Suns",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+        "color": ""
       },
       "away": {
-        "name": "Maccabi Rapyd Tel Aviv",
-        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
+        "name": "Golden State Warriors",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-28/gs-phx/playlist.m3u8?tk=QTLwmot7AAVxzqRoS4EjVQ&e=1798403096|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-196",
+    "title": "LDLC ASVEL vs Olympiacos",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1798657200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "LDLC ASVEL Villeurbanne",
+        "badge": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png"
+      },
+      "away": {
+        "name": "Olympiacos Piraeus",
+        "badge": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png"
       }
     },
     "hlsUrl": "",

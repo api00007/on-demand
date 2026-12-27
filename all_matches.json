@@ -1,33 +1,11 @@
 [
   {
-    "matchId": "tsdb-2649390",
-    "title": "Cartaginés vs Alajuelense",
-    "league": "Costa-Rica Liga FPD",
-    "category": "football",
-    "date": 1798336800000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Cartaginés",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0mo64x1589122311.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Alajuelense",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/zi9ft21707630526.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
     "matchId": "mm-own-73d75ad044",
     "title": "Melbourne City FC vs Auckland FC",
     "league": "A-League",
     "category": "football",
     "date": 1798354800000,
-    "status": "upcoming",
+    "status": "live",
     "teams": {
       "home": {
         "name": "Melbourne City FC",
@@ -56,6 +34,28 @@
       "away": {
         "name": "Central Coast Mariners FC",
         "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/5325.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2513060",
+    "title": "Chaves vs Torreense",
+    "league": "Portuguese LigaPro",
+    "category": "football",
+    "date": 1798369200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Chaves",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0e88hj1628850708.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Torreense",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/byn6c21659694982.png",
+        "color": ""
       }
     },
     "hlsUrl": "",
@@ -140,7 +140,7 @@
         "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-27/cov-che/playlist.m3u8?tk=3lyiP_BDWv4pLygycbx3_g&e=1798377326|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-27/cov-che/playlist.m3u8?tk=qHtQqObj6m-waHDicoMw2A&e=1798402997|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
@@ -382,7 +382,7 @@
         "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-27/mun-nfo/playlist.m3u8?tk=1TH36PEAFM0Th50mRu83Pg&e=1798377336|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-27/mun-nfo/playlist.m3u8?tk=MQllkHN6RHYfUhL1HqGkCw&e=1798403003|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
@@ -400,6 +400,28 @@
       "away": {
         "name": "Antwerp",
         "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/17544.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2513065",
+    "title": "Felgueiras vs Académica de Coimbra",
+    "league": "Portuguese LigaPro",
+    "category": "football",
+    "date": 1798394400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Felgueiras",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/yt6cw41720545499.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Académica de Coimbra",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/mwdq0z1593020085.png",
+        "color": ""
       }
     },
     "hlsUrl": "",
@@ -506,7 +528,7 @@
         "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-27/cry-ars/playlist.m3u8?tk=0xJah29oNHPh_86xQuxdBw&e=1798377340|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2026-12-27/cry-ars/playlist.m3u8?tk=V0c-n_i-BrIJ2P03w6BySw&e=1798403007|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
@@ -525,6 +547,28 @@
       "away": {
         "name": "RS Berkane",
         "badge": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2513062",
+    "title": "Farense vs Portimonense",
+    "league": "Portuguese LigaPro",
+    "category": "football",
+    "date": 1798403400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Farense",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0a09qc1690493592.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Portimonense",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/9ccun71593020108.png",
         "color": ""
       }
     },
@@ -658,265 +702,221 @@
     "sdUrl": ""
   },
   {
-    "matchId": "tsdb-2493657",
-    "title": "Hapoel Ramat Gan vs Hapoel Tel-Aviv",
-    "league": "Israeli Premier League",
-    "category": "football",
-    "date": 1798567200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Hapoel Ramat Gan",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/p7r2td1781805776.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Hapoel Tel-Aviv",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/19siqf1781239772.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-98deb12d83",
-    "title": "Wrexham vs Blackburn Rovers",
-    "league": "Championship",
-    "category": "football",
-    "date": 1798567200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Wrexham",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png"
-      },
-      "away": {
-        "name": "Blackburn Rovers",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-a01ecdde30",
-    "title": "Derby County vs Sheffield United",
+    "matchId": "mm-own-5fc230728f",
+    "title": "Watford vs Wolverhampton Wanderers",
     "league": "Championship",
     "category": "football",
     "date": 1798573500000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Derby County",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png"
+        "name": "Watford",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png"
       },
       "away": {
-        "name": "Sheffield United",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
+        "name": "Wolverhampton Wanderers",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-732b4d6b39",
-    "title": "Sheffield Wednesday vs Mansfield Town",
-    "league": "League One",
-    "category": "football",
-    "date": 1798573500000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Sheffield Wednesday",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/399.png"
-      },
-      "away": {
-        "name": "Mansfield Town",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/304.png"
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-own-bc86892fc8",
-    "title": "Swindon Town vs Exeter City",
+    "matchId": "mm-own-b21634e057",
+    "title": "Colchester United vs Crawley Town",
     "league": "League Two",
     "category": "football",
     "date": 1798573500000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Swindon Town",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png"
+        "name": "Colchester United",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png"
       },
       "away": {
-        "name": "Exeter City",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png"
+        "name": "Crawley Town",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-19b64c7a6f",
-    "title": "Aston Villa vs Liverpool",
+    "matchId": "mm-own-3cd2f73dac",
+    "title": "Everton vs Manchester City",
     "league": "Premier League",
     "category": "football",
-    "date": 1798661700000,
+    "date": 1798575300000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Aston Villa",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+        "name": "Everton",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
       },
       "away": {
-        "name": "Liverpool",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+        "name": "Manchester City",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-bbd14a4b0d",
-    "title": "Southampton vs Cardiff City",
-    "league": "Championship",
+    "matchId": "mm-own-f8e6d35d1c",
+    "title": "Al Ittihad vs Al Taawoun",
+    "league": "Saudi Pro League",
     "category": "football",
-    "date": 1798815600000,
+    "date": 1798736400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Southampton",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png"
+        "name": "Al Ittihad",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png"
       },
       "away": {
-        "name": "Cardiff City",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
+        "name": "Al Taawoun",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-2d2d2216ec",
-    "title": "Wycombe Wanderers vs Leicester City",
+    "matchId": "mm-own-1644941e01",
+    "title": "AFC Wimbledon vs Peterborough United",
     "league": "League One",
     "category": "football",
     "date": 1798815600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Wycombe Wanderers",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png"
+        "name": "AFC Wimbledon",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3802.png"
       },
       "away": {
-        "name": "Leicester City",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png"
+        "name": "Peterborough United",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/342.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-6b0a91bce2",
-    "title": "Cagliari vs Genoa",
+    "matchId": "mm-own-ad274faf81",
+    "title": "Newport County vs Barnet",
+    "league": "League Two",
+    "category": "football",
+    "date": 1798815600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Newport County",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png"
+      },
+      "away": {
+        "name": "Barnet",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-06e910b6c6",
+    "title": "Fiorentina vs Lazio",
     "league": "Serie A",
     "category": "football",
-    "date": 1798889400000,
+    "date": 1798898400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Cagliari",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
+        "name": "Fiorentina",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
       },
       "away": {
-        "name": "Genoa",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
+        "name": "Lazio",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-2341bdb7a0",
-    "title": "Plymouth Argyle vs Luton Town",
-    "league": "League One",
+    "matchId": "mm-own-50c63c0a46",
+    "title": "Levante vs Valencia",
+    "league": "LaLiga",
     "category": "football",
-    "date": 1798902000000,
+    "date": 1798902900000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Plymouth Argyle",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/307.png"
+        "name": "Levante",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
       },
       "away": {
-        "name": "Luton Town",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/301.png"
+        "name": "Valencia",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-3265d5e3da",
-    "title": "Toulouse vs Angers",
-    "league": "Ligue 1",
+    "matchId": "mm-own-047a73aca6",
+    "title": "Villarreal vs Sevilla",
+    "league": "LaLiga",
     "category": "football",
-    "date": 1798920000000,
+    "date": 1798981200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Toulouse",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
+        "name": "Villarreal",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
       },
       "away": {
-        "name": "Angers",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png"
+        "name": "Sevilla",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401875383",
-    "title": "Brisbane Bullets vs Cairns Taipans",
-    "league": "National Basketball League",
-    "category": "basketball",
-    "date": 1798351200000,
+    "matchId": "mm-own-a897da0a43",
+    "title": "Bologna vs Juventus",
+    "league": "Serie A",
+    "category": "football",
+    "date": 1799005500000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Brisbane Bullets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
-        "color": ""
+        "name": "Bologna",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
       },
       "away": {
-        "name": "Cairns Taipans",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
-        "color": ""
+        "name": "Juventus",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nbl/2026-12-27/bri-cns/playlist.m3u8?tk=spCnVnCgcWl6pHp1dPz7vg&e=1798377402|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "tsdb-2584790",
-    "title": "BK NH Ostrava vs BK Děčín",
-    "league": "Czech NBL",
+    "matchId": "tsdb-2660213",
+    "title": "KK Krka vs Cibona Zagreb",
+    "league": "Adriatic ABA League",
     "category": "basketball",
-    "date": 1798386300000,
+    "date": 1798372800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "BK NH Ostrava",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/oadz3j1726917419.png",
+        "name": "KK Krka",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/7igt5f1759230801.png",
         "color": ""
       },
       "away": {
-        "name": "BK Děčín",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/5y46le1691232447.png",
+        "name": "Cibona Zagreb",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/6gmgox1673366440.png",
         "color": ""
       }
     },
@@ -924,143 +924,154 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910196",
-    "title": "Cleveland Cavaliers vs Washington Wizards",
+    "matchId": "tsdb-2599345",
+    "title": "Le Mans Sarthe Basket vs Cholet",
+    "league": "French LNB",
+    "category": "basketball",
+    "date": 1798392600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Le Mans Sarthe Basket",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/iouj5l1757607112.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Cholet",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/rjb2631570976454.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401910200",
+    "title": "Sacramento Kings vs Utah Jazz",
     "league": "National Basketball Association",
     "category": "basketball",
     "date": 1798412400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Cleveland Cavaliers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+        "name": "Sacramento Kings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
         "color": ""
       },
       "away": {
-        "name": "Washington Wizards",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+        "name": "Utah Jazz",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-27/wsh-cle/playlist.m3u8?tk=5PtMAIIgJo_cK9erXOr-aQ&e=1798377413|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-27/utah-sac/playlist.m3u8?tk=jFH4qvx5O6FnSbrR_N9Q2g&e=1798403090|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-191",
-    "title": "Hapoel TLV vs Maccabi",
-    "league": "EuroLeague",
+    "matchId": "espn-401910209",
+    "title": "Phoenix Suns vs Golden State Warriors",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1798570800000,
+    "date": 1798509600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Hapoel IBI Tel Aviv",
-        "badge": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png"
+        "name": "Phoenix Suns",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+        "color": ""
       },
       "away": {
-        "name": "Maccabi Rapyd Tel Aviv",
-        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
+        "name": "Golden State Warriors",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-28/gs-phx/playlist.m3u8?tk=QTLwmot7AAVxzqRoS4EjVQ&e=1798403096|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-196",
+    "title": "LDLC ASVEL vs Olympiacos",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1798657200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "LDLC ASVEL Villeurbanne",
+        "badge": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png"
+      },
+      "away": {
+        "name": "Olympiacos Piraeus",
+        "badge": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401873147",
-    "title": "Minnesota Vikings vs Washington Commanders",
+    "matchId": "espn-401873155",
+    "title": "Detroit Lions vs New York Giants",
     "league": "National Football League",
     "category": "american-football",
-    "date": 1798333200000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Minnesota Vikings",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Washington Commanders",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-26/wsh-min/playlist.m3u8?tk=hAPy-nrTtIIjpvTkizGrcA&e=1798377426|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401874427",
-    "title": "Auburn Tigers vs Louisville Cardinals",
-    "league": "NCAA - Football",
-    "category": "american-football",
-    "date": 1798648200000,
+    "date": 1798506900000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Auburn Tigers",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+        "name": "Detroit Lions",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
         "color": ""
       },
       "away": {
-        "name": "Louisville Cardinals",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+        "name": "New York Giants",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cfb/2026-12-30/lou-aub/playlist.m3u8?tk=k8qF4a9cE9Jj9vAVq2Xi7g&e=1798377432|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2026-12-28/nyg-det/playlist.m3u8?tk=5vAvsSVdnNtYCOc-5F6HqA&e=1798403108|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401935431",
-    "title": "Vegas Vanguards vs Boston Fleet",
-    "league": "PWHL",
-    "category": "hockey",
+    "matchId": "tsdb-2550454",
+    "title": "Section Paloise vs ASM Clermont Auvergne",
+    "league": "French Top 14",
+    "category": "rugby",
+    "date": 1798376400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Section Paloise",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/zak92e1573136893.png",
+        "color": ""
+      },
+      "away": {
+        "name": "ASM Clermont Auvergne",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/qh7djg1622926100.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2659998",
+    "title": "PDC Darts Paddy Power World Darts Championship Round 3 Day 1",
+    "league": "PDC Darts",
+    "category": "darts",
     "date": 1798329600000,
     "status": "live",
     "teams": {
       "home": {
-        "name": "Vegas Vanguards",
-        "badge": "https://a.espncdn.com/i/teamlogos/pwhl/500/scoreboard/135290.png",
+        "name": "PDC Darts Paddy Power World Darts Championship Round 3 Day 1",
+        "badge": "",
         "color": ""
       },
       "away": {
-        "name": "Boston Fleet",
-        "badge": "https://a.espncdn.com/i/teamlogos/pwhl/500/scoreboard/135279.png",
+        "name": "",
+        "badge": "",
         "color": ""
       }
     },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401893038",
-    "title": "Columbus Blue Jackets vs Washington Capitals",
-    "league": "National Hockey League",
-    "category": "hockey",
-    "date": 1798743600000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Columbus Blue Jackets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Washington Capitals",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "mm-mot-dl-3556e72ab8",
-    "title": "Pamplona - X-Trial World Championship",
-    "league": "Motorsport",
-    "category": "motor-sports",
-    "date": 1798389000000,
-    "status": "upcoming",
-    "teams": {},
     "hlsUrl": "",
     "sdUrl": ""
   }
