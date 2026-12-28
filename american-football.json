@@ -1,46 +1,68 @@
 [
   {
-    "matchId": "espn-401874430",
-    "title": "Ole Miss Rebels vs USC Trojans",
+    "matchId": "espn-401874423",
+    "title": "Virginia Tech Hokies vs Army Black Knights",
     "league": "NCAA - Football",
     "category": "american-football",
-    "date": 1798749900000,
+    "date": 1798484400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Ole Miss Rebels",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+        "name": "Virginia Tech Hokies",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
         "color": ""
       },
       "away": {
-        "name": "USC Trojans",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+        "name": "Army Black Knights",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cfb/2026-12-31/usc-miss/playlist.m3u8?tk=UhONQZ7wjFaKEGj4RT9AdQ&e=1798487475|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401873167",
-    "title": "Carolina Panthers vs Seattle Seahawks",
-    "league": "National Football League",
+    "matchId": "espn-401874432",
+    "title": "Wisconsin Badgers vs Oklahoma Sooners",
+    "league": "NCAA - Football",
     "category": "american-football",
-    "date": 1798999200000,
+    "date": 1798909200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Carolina Panthers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+        "name": "Wisconsin Badgers",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
         "color": ""
       },
       "away": {
-        "name": "Seattle Seahawks",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+        "name": "Oklahoma Sooners",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2027-01-03/sea-car/playlist.m3u8?tk=jWFszv1tKKog6MoMfdPgLA&e=1798487482|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cfb/2027-01-02/ou-wis/playlist.m3u8?tk=-70wroKE2LUE4Xf9roN6CA&e=1798526648|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401873171",
+    "title": "Green Bay Packers vs Houston Texans",
+    "league": "National Football League",
+    "category": "american-football",
+    "date": 1799111700000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Green Bay Packers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Houston Texans",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2027-01-04/hou-gb/playlist.m3u8?tk=pFuaWq5rWJ0EaPcipxBc_Q&e=1798526654|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]
