@@ -1,42 +1,152 @@
 [
   {
-    "matchId": "espn-401910205",
-    "title": "LA Clippers vs Philadelphia 76ers",
-    "league": "National Basketball Association",
+    "matchId": "espn-401921138",
+    "title": "Texas Tech Red Raiders vs Mississippi Valley State Delta Devils",
+    "league": "NCAA Men's Basketball",
     "category": "basketball",
-    "date": 1798423200000,
+    "date": 1798504200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "LA Clippers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+        "name": "Texas Tech Red Raiders",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
         "color": ""
       },
       "away": {
-        "name": "Philadelphia 76ers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+        "name": "Mississippi Valley State Delta Devils",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-27/phi-lac/playlist.m3u8?tk=X_SQdQH-_rxuzixLFW71NA&e=1798461814|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/mvsu-ttu/playlist.m3u8?tk=BvThuiomOMzgi8QdkQ3ipw&e=1798487433|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "tsdb-2621925",
-    "title": "Oklahoma State vs Houston Christian",
-    "league": "NCAA Division I Basketball Mens",
+    "matchId": "espn-401906778",
+    "title": "Florida Gators vs Long Island University Sharks",
+    "league": "NCAA Men's Basketball",
     "category": "basketball",
-    "date": 1798570800000,
+    "date": 1798585200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Oklahoma State",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ilsl271583960502.png",
+        "name": "Florida Gators",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
         "color": ""
       },
       "away": {
-        "name": "Houston Christian",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/nykp091793439274.png",
+        "name": "Long Island University Sharks",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/112358.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-29/liu-fla/playlist.m3u8?tk=b_UP2aTxn2rR7q8ARgbzOw&e=1798487439|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401918094",
+    "title": "Miami Hurricanes vs NC State Wolfpack",
+    "league": "NCAA Men's Basketball",
+    "category": "basketball",
+    "date": 1798592400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Miami Hurricanes",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+        "color": ""
+      },
+      "away": {
+        "name": "NC State Wolfpack",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-29/ncsu-mia/playlist.m3u8?tk=L3shoKd1JI9LJj4H2oWPWg&e=1798487445|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2642716",
+    "title": "Wake Forest Women vs SMU Women",
+    "league": "NCAA Division I Basketball Women",
+    "category": "basketball",
+    "date": 1798740000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Wake Forest Women",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/eopzqx1738487322.png",
+        "color": ""
+      },
+      "away": {
+        "name": "SMU Women",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/glafxn1767538926.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2642727",
+    "title": "Georgia Tech Women vs Florida State Women",
+    "league": "NCAA Division I Basketball Women",
+    "category": "basketball",
+    "date": 1798743600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Georgia Tech Women",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/dhmyz31767523963.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Florida State Women",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/a3lvm31767522890.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2642732",
+    "title": "Missouri Women vs Mississippi State Women",
+    "league": "NCAA Division I Basketball Women",
+    "category": "basketball",
+    "date": 1798750800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Missouri Women",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/wj0pqv1741777233.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Mississippi State Women",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/rp7sq31767528668.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2645334",
+    "title": "UC Irvine Women vs Long Beach State Women",
+    "league": "NCAA Division I Basketball Women",
+    "category": "basketball",
+    "date": 1798754400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "UC Irvine Women",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/z2v03i1796403098.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Long Beach State Women",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/e4f38o1787093183.png",
         "color": ""
       }
     },
