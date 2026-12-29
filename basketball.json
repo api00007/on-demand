@@ -1,134 +1,110 @@
 [
   {
-    "matchId": "espn-401910209",
-    "title": "Phoenix Suns vs Golden State Warriors",
-    "league": "National Basketball Association",
+    "matchId": "espn-401909749",
+    "title": "Arizona Wildcats vs Incarnate Word Cardinals",
+    "league": "NCAA Men's Basketball",
     "category": "basketball",
     "date": 1798509600000,
-    "status": "upcoming",
+    "status": "live",
     "teams": {
       "home": {
-        "name": "Phoenix Suns",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+        "name": "Arizona Wildcats",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
         "color": ""
       },
       "away": {
-        "name": "Golden State Warriors",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "name": "Incarnate Word Cardinals",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-28/gs-phx/playlist.m3u8?tk=lLdKwMnXba9HLx2jY9_u-g&e=1798526606|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/uiw-ariz/playlist.m3u8?tk=NCeWf8yk_8_t2QpHdId6cQ&e=1798553687|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910213",
-    "title": "Indiana Pacers vs LA Clippers",
-    "league": "National Basketball Association",
+    "matchId": "tsdb-2560999",
+    "title": "KK Triglav Kranj vs KK MZT Skopje",
+    "league": "Adriatic ABA League 2",
     "category": "basketball",
-    "date": 1798588800000,
+    "date": 1798563600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Indiana Pacers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+        "name": "KK Triglav Kranj",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/u7zonb1637890670.png",
         "color": ""
       },
       "away": {
-        "name": "LA Clippers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+        "name": "KK MZT Skopje",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/73whsf1673366550.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-29/lac-ind/playlist.m3u8?tk=SUGQ_iJSVLe21FK6O0V9ug&e=1798526612|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401926140",
-    "title": "UCLA Bruins vs San Diego State Aztecs",
+    "matchId": "mm-el-E2026-195",
+    "title": "Real Madrid vs Dubai",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1798574400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Real Madrid",
+        "badge": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png"
+      },
+      "away": {
+        "name": "Dubai Basketball",
+        "badge": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401906875",
+    "title": "Texas Longhorns vs East Texas A&M Lions",
     "league": "NCAA Men's Basketball",
+    "category": "basketball",
+    "date": 1798592400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Texas Longhorns",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+        "color": ""
+      },
+      "away": {
+        "name": "East Texas A&M Lions",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2837.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-29/etam-tex/playlist.m3u8?tk=8Vbj724m7gowk89kaheOIg&e=1798553706|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401910218",
+    "title": "Sacramento Kings vs Philadelphia 76ers",
+    "league": "National Basketball Association",
     "category": "basketball",
     "date": 1798599600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "UCLA Bruins",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+        "name": "Sacramento Kings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
         "color": ""
       },
       "away": {
-        "name": "San Diego State Aztecs",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+        "name": "Philadelphia 76ers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-29/sdsu-ucla/playlist.m3u8?tk=Y7N784KoxYfnJMmdEqQi0A&e=1798526618|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2645317",
-    "title": "Northern Kentucky Women vs Oakland Women",
-    "league": "NCAA Division I Basketball Women",
-    "category": "basketball",
-    "date": 1798740000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Northern Kentucky Women",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/pis6tx1796402206.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Oakland Women",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/2rd0hd1796402608.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2645323",
-    "title": "Texas A&M-Corpus Christi Women vs Houston Christian Women",
-    "league": "NCAA Division I Basketball Women",
-    "category": "basketball",
-    "date": 1798743600000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Texas A&M-Corpus Christi Women",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/10vp5m1796403040.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Houston Christian Women",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/c8uakn1787085238.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2644200",
-    "title": "Denver Women vs Santa Clara Women",
-    "league": "NCAA Division I Basketball Women",
-    "category": "basketball",
-    "date": 1798750800000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Denver Women",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ca7oqo1782585890.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Santa Clara Women",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/kh52pk1796402290.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-29/phi-sac/playlist.m3u8?tk=hQQZIvhA2oxnTXCArTv0Jw&e=1798553712|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]
