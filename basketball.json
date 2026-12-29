@@ -1,42 +1,20 @@
 [
   {
-    "matchId": "espn-401909749",
-    "title": "Arizona Wildcats vs Incarnate Word Cardinals",
-    "league": "NCAA Men's Basketball",
+    "matchId": "tsdb-2588554",
+    "title": "PAOK BC vs Bahçeşehir Koleji SK",
+    "league": "EuroCup Basketball",
     "category": "basketball",
-    "date": 1798509600000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Arizona Wildcats",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Incarnate Word Cardinals",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/uiw-ariz/playlist.m3u8?tk=NCeWf8yk_8_t2QpHdId6cQ&e=1798553687|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2560999",
-    "title": "KK Triglav Kranj vs KK MZT Skopje",
-    "league": "Adriatic ABA League 2",
-    "category": "basketball",
-    "date": 1798563600000,
+    "date": 1798569000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "KK Triglav Kranj",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/u7zonb1637890670.png",
+        "name": "PAOK BC",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/xojprw1792765762.png",
         "color": ""
       },
       "away": {
-        "name": "KK MZT Skopje",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/73whsf1673366550.png",
+        "name": "Bahçeşehir Koleji SK",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/twgvxv1726910272.png",
         "color": ""
       }
     },
@@ -44,67 +22,91 @@
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-195",
-    "title": "Real Madrid vs Dubai",
-    "league": "EuroLeague",
+    "matchId": "tsdb-2621921",
+    "title": "Maryland vs Radford",
+    "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1798574400000,
+    "date": 1798587000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Real Madrid",
-        "badge": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png"
+        "name": "Maryland",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/x2p8011738413386.png",
+        "color": ""
       },
       "away": {
-        "name": "Dubai Basketball",
-        "badge": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png"
+        "name": "Radford",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/4e6dwb1585082691.png",
+        "color": ""
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401906875",
-    "title": "Texas Longhorns vs East Texas A&M Lions",
+    "matchId": "espn-401909795",
+    "title": "Kansas Jayhawks vs LSU New Orleans Privateers",
     "league": "NCAA Men's Basketball",
     "category": "basketball",
     "date": 1798592400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Texas Longhorns",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+        "name": "Kansas Jayhawks",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
         "color": ""
       },
       "away": {
-        "name": "East Texas A&M Lions",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2837.png",
+        "name": "LSU New Orleans Privateers",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2443.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-29/etam-tex/playlist.m3u8?tk=8Vbj724m7gowk89kaheOIg&e=1798553706|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-29/nola-ku/playlist.m3u8?tk=qDftiimTviRP6XiqTKWxag&e=1798583647|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910218",
-    "title": "Sacramento Kings vs Philadelphia 76ers",
-    "league": "National Basketball Association",
+    "matchId": "espn-401875335",
+    "title": "Brisbane Bullets vs Adelaide 36ers",
+    "league": "National Basketball League",
     "category": "basketball",
-    "date": 1798599600000,
+    "date": 1798619400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Sacramento Kings",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "name": "Brisbane Bullets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
         "color": ""
       },
       "away": {
-        "name": "Philadelphia 76ers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+        "name": "Adelaide 36ers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/adl.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-29/phi-sac/playlist.m3u8?tk=hQQZIvhA2oxnTXCArTv0Jw&e=1798553712|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nbl/2026-12-30/bri-adl/playlist.m3u8?tk=PgJrFO7IEKNp-8G3JuUTdg&e=1798583653|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401910222",
+    "title": "Chicago Bulls vs Boston Celtics",
+    "league": "National Basketball Association",
+    "category": "basketball",
+    "date": 1798678800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Chicago Bulls",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Boston Celtics",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-30/bos-chi/playlist.m3u8?tk=K-2fD4IZhCLTRNWnM5PMDQ&e=1798583659|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]
