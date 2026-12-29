@@ -1,42 +1,20 @@
 [
   {
-    "matchId": "tsdb-2588554",
-    "title": "PAOK BC vs Bahçeşehir Koleji SK",
-    "league": "EuroCup Basketball",
+    "matchId": "espn-401921857",
+    "title": "Michigan Wolverines vs Michigan State Spartans",
+    "league": "NCAA Women's Basketball",
     "category": "basketball",
-    "date": 1798569000000,
+    "date": 1798585200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "PAOK BC",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/xojprw1792765762.png",
+        "name": "Michigan Wolverines",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
         "color": ""
       },
       "away": {
-        "name": "Bahçeşehir Koleji SK",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/twgvxv1726910272.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2621921",
-    "title": "Maryland vs Radford",
-    "league": "NCAA Division I Basketball Mens",
-    "category": "basketball",
-    "date": 1798587000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Maryland",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/x2p8011738413386.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Radford",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/4e6dwb1585082691.png",
+        "name": "Michigan State Spartans",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
         "color": ""
       }
     },
@@ -62,51 +40,27 @@
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-29/nola-ku/playlist.m3u8?tk=qDftiimTviRP6XiqTKWxag&e=1798583647|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2026-12-29/nola-ku/playlist.m3u8?tk=0axxSNQthAfaAMhOub9c3g&e=1798612644|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401875335",
-    "title": "Brisbane Bullets vs Adelaide 36ers",
-    "league": "National Basketball League",
+    "matchId": "mm-el-E2026-198",
+    "title": "Bayern Munich vs Besiktas",
+    "league": "EuroLeague",
     "category": "basketball",
-    "date": 1798619400000,
+    "date": 1798657200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Brisbane Bullets",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
-        "color": ""
+        "name": "FC Bayern Munich",
+        "badge": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png"
       },
       "away": {
-        "name": "Adelaide 36ers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/adl.png",
-        "color": ""
+        "name": "Besiktas Fuzul Istanbul",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nbl/2026-12-30/bri-adl/playlist.m3u8?tk=PgJrFO7IEKNp-8G3JuUTdg&e=1798583653|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401910222",
-    "title": "Chicago Bulls vs Boston Celtics",
-    "league": "National Basketball Association",
-    "category": "basketball",
-    "date": 1798678800000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Chicago Bulls",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Boston Celtics",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-30/bos-chi/playlist.m3u8?tk=K-2fD4IZhCLTRNWnM5PMDQ&e=1798583659|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   }
 ]
