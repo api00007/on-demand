@@ -1,46 +1,68 @@
 [
   {
-    "matchId": "espn-401874396",
-    "title": "UCLA Bruins vs SMU Mustangs",
+    "matchId": "espn-401874299",
+    "title": "Utah Utes vs Miami Hurricanes",
     "league": "NCAA - Football",
     "category": "american-football",
-    "date": 1798743600000,
+    "date": 1798677000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "UCLA Bruins",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+        "name": "Utah Utes",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
         "color": ""
       },
       "away": {
-        "name": "SMU Mustangs",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
+        "name": "Miami Hurricanes",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cfb/2026-12-31/smu-ucla/playlist.m3u8?tk=dLcDAPkfCOXCVAWVpKov7w&e=1798632807|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cfb/2026-12-30/mia-utah/playlist.m3u8?tk=EVSaaVxYyzb3AQY-4o-1rw&e=1798659792|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401873162",
-    "title": "Cleveland Browns vs Indianapolis Colts",
-    "league": "National Football League",
+    "matchId": "espn-401874395",
+    "title": "LSU Tigers vs Iowa State Cyclones",
+    "league": "NCAA - Football",
     "category": "american-football",
-    "date": 1798999200000,
+    "date": 1798936200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Cleveland Browns",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+        "name": "LSU Tigers",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
         "color": ""
       },
       "away": {
-        "name": "Indianapolis Colts",
-        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+        "name": "Iowa State Cyclones",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2027-01-03/ind-cle/playlist.m3u8?tk=YxdUBEAVynTq5dl7I_aCcw&e=1798632813|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cfb/2027-01-02/isu-lsu/playlist.m3u8?tk=gvpfb6L6ChnzYYe5G6iRLw&e=1798659798|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401873157",
+    "title": "New England Patriots vs Denver Broncos",
+    "league": "National Football League",
+    "category": "american-football",
+    "date": 1799025600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "New England Patriots",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Denver Broncos",
+        "badge": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nfl/2027-01-03/den-ne/playlist.m3u8?tk=a0EUG6ABNfiXCNCEOMVQUw&e=1798659804|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]

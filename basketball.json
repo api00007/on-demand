@@ -1,42 +1,42 @@
 [
   {
-    "matchId": "espn-401910215",
-    "title": "Memphis Grizzlies vs San Antonio Spurs",
-    "league": "National Basketball Association",
+    "matchId": "espn-401875335",
+    "title": "Brisbane Bullets vs Adelaide 36ers",
+    "league": "National Basketball League",
     "category": "basketball",
-    "date": 1798592400000,
+    "date": 1798619400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Memphis Grizzlies",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "name": "Brisbane Bullets",
+        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
         "color": ""
       },
       "away": {
-        "name": "San Antonio Spurs",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "name": "Adelaide 36ers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nbl/500/adl.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-29/sa-mem/playlist.m3u8?tk=BsbK5RjmITBGdKiAg43esw&e=1798632789|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nbl/2026-12-30/bri-adl/playlist.m3u8?tk=OfcZCcMdY9eCKJtFBywcTQ&e=1798659756|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "tsdb-2596124",
-    "title": "Utah vs Air Force",
-    "league": "NCAA Division I Basketball Mens",
+    "matchId": "tsdb-2588566",
+    "title": "KK Cedevita Olimpija vs Aris BC",
+    "league": "EuroCup Basketball",
     "category": "basketball",
-    "date": 1798599600000,
+    "date": 1798651800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Utah",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/nkofew1753119197.png",
+        "name": "KK Cedevita Olimpija",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ef3e6j1673366478.png",
         "color": ""
       },
       "away": {
-        "name": "Air Force",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/puoa6f1580671298.png",
+        "name": "Aris BC",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/l0tssh1739659466.png",
         "color": ""
       }
     },
@@ -44,25 +44,89 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910221",
-    "title": "Toronto Raptors vs Washington Wizards",
-    "league": "National Basketball Association",
+    "matchId": "mm-el-E2026-199",
+    "title": "Virtus Bologna vs Milan",
+    "league": "EuroLeague",
     "category": "basketball",
-    "date": 1798677000000,
+    "date": 1798659000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Toronto Raptors",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+        "name": "Virtus Bologna",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
+      },
+      "away": {
+        "name": "Armani Olimpia Milan",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2621964",
+    "title": "Wisconsin vs Colorado State",
+    "league": "NCAA Division I Basketball Mens",
+    "category": "basketball",
+    "date": 1798678800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Wisconsin",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/mo5d721586526987.png",
         "color": ""
       },
       "away": {
-        "name": "Washington Wizards",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+        "name": "Colorado State",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/vrq97w1581687256.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-30/wsh-tor/playlist.m3u8?tk=OZRJH_WU6dpJ5l8kL339HQ&e=1798632801|Referer=https://ondemand.st",
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401910228",
+    "title": "Cleveland Cavaliers vs LA Clippers",
+    "league": "National Basketball Association",
+    "category": "basketball",
+    "date": 1798747200000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Cleveland Cavaliers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+        "color": ""
+      },
+      "away": {
+        "name": "LA Clippers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-31/lac-cle/playlist.m3u8?tk=e5vkzFUvM8G2gHif8dfHjA&e=1798659780|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2645352",
+    "title": "Western Michigan Women vs Eastern Michigan Women",
+    "league": "NCAA Division I Basketball Women",
+    "category": "basketball",
+    "date": 1798912800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Western Michigan Women",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/wvtyzp1796403552.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Eastern Michigan Women",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/c99gvp1782586910.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
     "sdUrl": ""
   }
 ]
