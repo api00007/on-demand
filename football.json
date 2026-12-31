@@ -5,7 +5,7 @@
     "league": "A-League",
     "category": "football",
     "date": 1798704000000,
-    "status": "upcoming",
+    "status": "live",
     "teams": {
       "home": {
         "name": "Central Coast Mariners FC",
@@ -219,28 +219,6 @@
       "away": {
         "name": "Maccabi Herzliya",
         "badge": "https://r2.thesportsdb.com/images/media/team/badge/1yaiqr1688622486.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2493872",
-    "title": "Hapoel Ra'anana vs Hapoel Afula",
-    "league": "Israeli Liga Leumit",
-    "category": "football",
-    "date": 1798808400000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Hapoel Ra'anana",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/h7annf1513886063.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Hapoel Afula",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/e8v3011664188566.png",
         "color": ""
       }
     },
@@ -668,122 +646,200 @@
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-b8d8b32b33",
-    "title": "Walsall vs Cheltenham Town",
+    "matchId": "mm-own-39ba1e38c6",
+    "title": "Colchester United vs Rotherham United",
     "league": "League Two",
     "category": "football",
     "date": 1798815600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Walsall",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png"
+        "name": "Colchester United",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png"
       },
       "away": {
-        "name": "Cheltenham Town",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png"
+        "name": "Rotherham United",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-f1e4ad7df3",
-    "title": "Nottingham Forest vs Fulham",
-    "league": "Premier League",
+    "matchId": "mm-own-ad274faf81",
+    "title": "Newport County vs Barnet",
+    "league": "League Two",
+    "category": "football",
+    "date": 1798815600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Newport County",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png"
+      },
+      "away": {
+        "name": "Barnet",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-b2c470c16d",
+    "title": "Torino vs Venezia",
+    "league": "Serie A",
+    "category": "football",
+    "date": 1798898400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Torino",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
+      },
+      "away": {
+        "name": "Venezia",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png"
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/seriea/2027-01-02/tor-ven/playlist.m3u8?tk=wrlZaz3nXNt2kjuRDhStKQ&e=1798755630|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-7a4a1a8c0b",
+    "title": "Al Diriyah vs Al Shabab",
+    "league": "Saudi Pro League",
+    "category": "football",
+    "date": 1798901700000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Al Diriyah",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png"
+      },
+      "away": {
+        "name": "Al Shabab",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-c3692ed2d8",
+    "title": "Gillingham vs Exeter City",
+    "league": "League Two",
     "category": "football",
     "date": 1798902000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Nottingham Forest",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+        "name": "Gillingham",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png"
       },
       "away": {
-        "name": "Fulham",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/pl/2027-01-02/nfo-ful/playlist.m3u8?tk=HQa-x-MOiqfyjP-eR3QSKg&e=1798726557|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2493661",
-    "title": "Maccabi Haifa vs Hapoel Ironi Kiryat Shmona",
-    "league": "Israeli Premier League",
-    "category": "football",
-    "date": 1798912800000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Maccabi Haifa",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/kh3psh1781805608.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Hapoel Ironi Kiryat Shmona",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/401ntu1579020023.png",
-        "color": ""
+        "name": "Exeter City",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-73f416d115",
-    "title": "Le Mans vs Lyon",
+    "matchId": "mm-own-dae8f9ce42",
+    "title": "AS Monaco vs Nice",
     "league": "Ligue 1",
     "category": "football",
-    "date": 1798984800000,
+    "date": 1798920000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Le Mans",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png"
+        "name": "AS Monaco",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
       },
       "away": {
-        "name": "Lyon",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
+        "name": "Nice",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png"
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/ligue1/2027-01-03/mns-lyon/playlist.m3u8?tk=F1C46kwCpJnEwySfWH6a9w&e=1798726569|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/ligue1/2027-01-02/mon-nice/playlist.m3u8?tk=Ud3pN-08Mjrq_KyrmVv7qg&e=1798755648|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-151a4e0161",
-    "title": "Estoril vs Maritimo",
-    "league": "Primeira Liga",
+    "matchId": "mm-own-3feaead15e",
+    "title": "Real Madrid vs Getafe",
+    "league": "LaLiga",
     "category": "football",
-    "date": 1799093700000,
+    "date": 1798989300000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Estoril",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png"
+        "name": "Real Madrid",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
       },
       "away": {
-        "name": "Maritimo",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png"
+        "name": "Getafe",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/laliga/2027-01-03/rma-get/playlist.m3u8?tk=aQGG-j7r4uSNCEBcNrJQ-g&e=1798755654|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-f67fce8820",
+    "title": "Celta Vigo vs Deportivo",
+    "league": "LaLiga",
+    "category": "football",
+    "date": 1799006400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Celta Vigo",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
+      },
+      "away": {
+        "name": "Deportivo",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/laliga/2027-01-03/cel-dep/playlist.m3u8?tk=_vqbce3rHnNhXq4H0_9V4g&e=1798755660|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-own-c0cbe90d36",
+    "title": "Frosinone vs Bologna",
+    "league": "Serie A",
+    "category": "football",
+    "date": 1799244000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Frosinone",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
+      },
+      "away": {
+        "name": "Bologna",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
       }
     },
     "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-own-144b04412e",
-    "title": "Ipswich Town vs Coventry City",
+    "matchId": "mm-own-ae55ef3f5f",
+    "title": "Manchester United vs Newcastle United",
     "league": "Premier League",
     "category": "football",
-    "date": 1799263800000,
+    "date": 1799352000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Ipswich Town",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
+        "name": "Manchester United",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
       },
       "away": {
-        "name": "Coventry City",
-        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+        "name": "Newcastle United",
+        "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
       }
     },
     "hlsUrl": "",
