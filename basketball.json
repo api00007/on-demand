@@ -1,63 +1,85 @@
 [
   {
-    "matchId": "espn-401910232",
-    "title": "New Orleans Pelicans vs Los Angeles Lakers",
-    "league": "National Basketball Association",
+    "matchId": "espn-401922067",
+    "title": "Purdue Boilermakers vs Michigan Wolverines",
+    "league": "NCAA Women's Basketball",
     "category": "basketball",
-    "date": 1798765200000,
+    "date": 1798822800000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "New Orleans Pelicans",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+        "name": "Purdue Boilermakers",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
         "color": ""
       },
       "away": {
-        "name": "Los Angeles Lakers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "name": "Michigan Wolverines",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-31/lal-no/playlist.m3u8?tk=Kx-LnEurAEvEZG5o5SZwaA&e=1798805063|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401910240",
-    "title": "Utah Jazz vs Boston Celtics",
-    "league": "National Basketball Association",
+    "matchId": "tsdb-2622033",
+    "title": "Tarleton State vs North Florida",
+    "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1798857000000,
+    "date": 1798927200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Utah Jazz",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+        "name": "Tarleton State",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/qowtky1637683953.png",
         "color": ""
       },
       "away": {
-        "name": "Boston Celtics",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "name": "North Florida",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/rdkatk1641186170.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2027-01-01/bos-utah/playlist.m3u8?tk=-JSWKaj9-FRfQEu_r4W3Cg&e=1798805069|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-206",
-    "title": "Valencia vs Partizan",
+    "matchId": "tsdb-2597028",
+    "title": "Westchester Knicks vs Osceola Magic",
+    "league": "NBA G League",
+    "category": "basketball",
+    "date": 1799006400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Westchester Knicks",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/q7aory1526836555.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Osceola Magic",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ysurko1761917764.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-209",
+    "title": "Baskonia vs Virtus Bologna",
     "league": "EuroLeague",
     "category": "basketball",
-    "date": 1799350200000,
+    "date": 1799436600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Valencia Basket",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHL/bc3e00b2-fea4-40be-a7ec-1e633129bde3.png"
+        "name": "Kosner Baskonia Vitoria-Gasteiz",
+        "badge": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png"
       },
       "away": {
-        "name": "Partizan Mozzart Bet Belgrade",
-        "badge": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png"
+        "name": "Virtus Bologna",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
       }
     },
     "hlsUrl": "",
