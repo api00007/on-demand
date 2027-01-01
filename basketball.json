@@ -1,54 +1,10 @@
 [
   {
-    "matchId": "espn-401922067",
-    "title": "Purdue Boilermakers vs Michigan Wolverines",
-    "league": "NCAA Women's Basketball",
-    "category": "basketball",
-    "date": 1798822800000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Purdue Boilermakers",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Michigan Wolverines",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2622033",
-    "title": "Tarleton State vs North Florida",
-    "league": "NCAA Division I Basketball Mens",
-    "category": "basketball",
-    "date": 1798927200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Tarleton State",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/qowtky1637683953.png",
-        "color": ""
-      },
-      "away": {
-        "name": "North Florida",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/rdkatk1641186170.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2597028",
+    "matchId": "tsdb-2597016",
     "title": "Westchester Knicks vs Osceola Magic",
     "league": "NBA G League",
     "category": "basketball",
-    "date": 1799006400000,
+    "date": 1798833600000,
     "status": "upcoming",
     "teams": {
       "home": {
@@ -66,20 +22,64 @@
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-209",
-    "title": "Baskonia vs Virtus Bologna",
-    "league": "EuroLeague",
+    "matchId": "espn-401922776",
+    "title": "Kansas Jayhawks vs West Virginia Mountaineers",
+    "league": "NCAA Men's Basketball",
     "category": "basketball",
-    "date": 1799436600000,
+    "date": 1798914600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Kosner Baskonia Vitoria-Gasteiz",
-        "badge": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png"
+        "name": "Kansas Jayhawks",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
+        "color": ""
       },
       "away": {
-        "name": "Virtus Bologna",
-        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png"
+        "name": "West Virginia Mountaineers",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2027-01-02/wvu-ku/playlist.m3u8?tk=1hLkF98yQmt84YYY2ifHLA&e=1798864137|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2597021",
+    "title": "Grand Rapids Gold vs Windy City Bulls",
+    "league": "NBA G League",
+    "category": "basketball",
+    "date": 1798934400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Grand Rapids Gold",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/67kr511629981718.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Windy City Bulls",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/isbnf51487269460.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-203",
+    "title": "Maccabi vs Panathinaikos",
+    "league": "EuroLeague",
+    "category": "basketball",
+    "date": 1799342400000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
+      },
+      "away": {
+        "name": "Panathinaikos AKTOR Athens",
+        "badge": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png"
       }
     },
     "hlsUrl": "",
