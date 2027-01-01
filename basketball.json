@@ -1,87 +1,63 @@
 [
   {
-    "matchId": "espn-401910228",
-    "title": "Cleveland Cavaliers vs LA Clippers",
+    "matchId": "espn-401910232",
+    "title": "New Orleans Pelicans vs Los Angeles Lakers",
     "league": "National Basketball Association",
-    "category": "basketball",
-    "date": 1798747200000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Cleveland Cavaliers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-        "color": ""
-      },
-      "away": {
-        "name": "LA Clippers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-31/lac-cle/playlist.m3u8?tk=6regXb7NK7_rMLZhoLHwzg&e=1798784964|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2621975",
-    "title": "Gonzaga vs Cornell",
-    "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
     "date": 1798765200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Gonzaga",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/e5tc3a1582304403.png",
+        "name": "New Orleans Pelicans",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
         "color": ""
       },
       "away": {
-        "name": "Cornell",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/k809fk1581687582.png",
+        "name": "Los Angeles Lakers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
         "color": ""
       }
     },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2026-12-31/lal-no/playlist.m3u8?tk=Kx-LnEurAEvEZG5o5SZwaA&e=1798805063|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "tsdb-2596184",
-    "title": "Jacksonville State vs Western Kentucky",
-    "league": "NCAA Division I Basketball Mens",
+    "matchId": "espn-401910240",
+    "title": "Utah Jazz vs Boston Celtics",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1798927200000,
+    "date": 1798857000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Jacksonville State",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/0uzkw21641186094.png",
+        "name": "Utah Jazz",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
         "color": ""
       },
       "away": {
-        "name": "Western Kentucky",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/ongrj21587327792.png",
+        "name": "Boston Celtics",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "color": ""
       }
     },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2027-01-01/bos-utah/playlist.m3u8?tk=-JSWKaj9-FRfQEu_r4W3Cg&e=1798805069|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401905615",
-    "title": "Western Kentucky Hilltoppers vs New Mexico State Aggies",
-    "league": "NCAA Men's Basketball",
+    "matchId": "mm-el-E2026-206",
+    "title": "Valencia vs Partizan",
+    "league": "EuroLeague",
     "category": "basketball",
-    "date": 1799368200000,
+    "date": 1799350200000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Western Kentucky Hilltoppers",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png",
-        "color": ""
+        "name": "Valencia Basket",
+        "badge": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHL/bc3e00b2-fea4-40be-a7ec-1e633129bde3.png"
       },
       "away": {
-        "name": "New Mexico State Aggies",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
-        "color": ""
+        "name": "Partizan Mozzart Bet Belgrade",
+        "badge": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png"
       }
     },
     "hlsUrl": "",
