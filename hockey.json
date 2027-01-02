@@ -1,46 +1,24 @@
 [
   {
-    "matchId": "espn-401893050",
-    "title": "Washington Capitals vs Ottawa Senators",
+    "matchId": "espn-401893057",
+    "title": "Los Angeles Kings vs New Jersey Devils",
     "league": "National Hockey League",
     "category": "hockey",
-    "date": 1798934400000,
+    "date": 1798941600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Washington Capitals",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+        "name": "Los Angeles Kings",
+        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
         "color": ""
       },
       "away": {
-        "name": "Ottawa Senators",
-        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+        "name": "New Jersey Devils",
+        "badge": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
         "color": ""
       }
     },
-    "hlsUrl": "",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "espn-401923197",
-    "title": "Penn State Nittany Lions vs Ohio State Buckeyes",
-    "league": "NCAA Men's Ice Hockey",
-    "category": "hockey",
-    "date": 1799535600000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Penn State Nittany Lions",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Ohio State Buckeyes",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nhl/2027-01-02/nj-la/playlist.m3u8?tk=nlBhjvsF9MmZPBGFWd0XyA&e=1798931522|Referer=https://ondemand.st",
     "sdUrl": ""
   }
 ]

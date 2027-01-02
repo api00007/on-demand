@@ -1,42 +1,20 @@
 [
   {
-    "matchId": "espn-401910237",
-    "title": "Toronto Raptors vs LA Clippers",
-    "league": "National Basketball Association",
+    "matchId": "tsdb-2584799",
+    "title": "BK Pardubice vs USK Praha",
+    "league": "Czech NBL",
     "category": "basketball",
-    "date": 1798849800000,
-    "status": "live",
-    "teams": {
-      "home": {
-        "name": "Toronto Raptors",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "color": ""
-      },
-      "away": {
-        "name": "LA Clippers",
-        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2027-01-01/lac-tor/playlist.m3u8?tk=T8f_sb-QKP71SWCBnIca8g&e=1798902614|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2571856",
-    "title": "Obradoiro CAB vs Valencia Basket",
-    "league": "Spanish Liga ACB",
-    "category": "basketball",
-    "date": 1798909200000,
+    "date": 1798902000000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Obradoiro CAB",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/06qdqv1677768007.png",
+        "name": "BK Pardubice",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/xhev2n1759326763.png",
         "color": ""
       },
       "away": {
-        "name": "Valencia Basket",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/9qyc231536398868.png",
+        "name": "USK Praha",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/q4av411586421346.png",
         "color": ""
       }
     },
@@ -44,43 +22,65 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401918103",
-    "title": "Pittsburgh Panthers vs Miami Hurricanes",
-    "league": "NCAA Men's Basketball",
+    "matchId": "tsdb-2555674",
+    "title": "Mississippi vs Georgia",
+    "league": "NCAA Division I Basketball Mens",
+    "category": "basketball",
+    "date": 1798912800000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Mississippi",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/fo2dfp1583937586.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Georgia",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/bu52001720071086.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "tsdb-2622019",
+    "title": "UAB vs East Carolina",
+    "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
     "date": 1798916400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Pittsburgh Panthers",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+        "name": "UAB",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/xv2o861587215124.png",
         "color": ""
       },
       "away": {
-        "name": "Miami Hurricanes",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+        "name": "East Carolina",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/e0mhp21581781736.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2027-01-02/mia-pitt/playlist.m3u8?tk=VYVqZkx0BSCnmlxoUsqxCw&e=1798902626|Referer=https://ondemand.st",
+    "hlsUrl": "",
     "sdUrl": ""
   },
   {
-    "matchId": "tsdb-2622011",
-    "title": "Wake Forest vs Virginia Tech",
+    "matchId": "tsdb-2622027",
+    "title": "George Washington vs Saint Josephs",
     "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1798921800000,
+    "date": 1798923600000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Wake Forest",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/09yi3p1738487272.png",
+        "name": "George Washington",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/6xkmbg1582055588.png",
         "color": ""
       },
       "away": {
-        "name": "Virginia Tech",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/6htzf01585581001.png",
+        "name": "Saint Josephs",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/88axz01585147909.png",
         "color": ""
       }
     },
@@ -88,65 +88,43 @@
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401902310",
-    "title": "Texas Longhorns vs Florida Gators",
-    "league": "NCAA Men's Basketball",
+    "matchId": "espn-401910243",
+    "title": "Indiana Pacers vs Minnesota Timberwolves",
+    "league": "National Basketball Association",
     "category": "basketball",
-    "date": 1798930800000,
+    "date": 1798934400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Texas Longhorns",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+        "name": "Indiana Pacers",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
         "color": ""
       },
       "away": {
-        "name": "Florida Gators",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+        "name": "Minnesota Timberwolves",
+        "badge": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
         "color": ""
       }
     },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2027-01-02/fla-tex/playlist.m3u8?tk=PXs5GXbyi-PEOFl3_K-ygQ&e=1798902638|Referer=https://ondemand.st",
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/nba/2027-01-02/min-ind/playlist.m3u8?tk=af_8qLCY_xS93b4jVDhjSQ&e=1798931480|Referer=https://ondemand.st",
     "sdUrl": ""
   },
   {
-    "matchId": "espn-401902309",
-    "title": "Tennessee Volunteers vs Vanderbilt Commodores",
-    "league": "NCAA Men's Basketball",
+    "matchId": "tsdb-2596167",
+    "title": "Wyoming vs Nevada",
+    "league": "NCAA Division I Basketball Mens",
     "category": "basketball",
-    "date": 1798938000000,
+    "date": 1798938900000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Tennessee Volunteers",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+        "name": "Wyoming",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/cxeotw1587328960.png",
         "color": ""
       },
       "away": {
-        "name": "Vanderbilt Commodores",
-        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-        "color": ""
-      }
-    },
-    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2027-01-02/van-tenn/playlist.m3u8?tk=1ilYJhPotDst003ztDPnqA&e=1798902644|Referer=https://ondemand.st",
-    "sdUrl": ""
-  },
-  {
-    "matchId": "tsdb-2588966",
-    "title": "Valencia Basket Women vs Uni Girona CB Women",
-    "league": "Spanish Liga Femenina de Baloncesto",
-    "category": "basketball",
-    "date": 1798974000000,
-    "status": "upcoming",
-    "teams": {
-      "home": {
-        "name": "Valencia Basket Women",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/u0zuhi1757704054.png",
-        "color": ""
-      },
-      "away": {
-        "name": "Uni Girona CB Women",
-        "badge": "https://r2.thesportsdb.com/images/media/team/badge/tdcgze1721544636.png",
+        "name": "Nevada",
+        "badge": "https://r2.thesportsdb.com/images/media/team/badge/18ufqx1642633280.png",
         "color": ""
       }
     },
@@ -154,20 +132,64 @@
     "sdUrl": ""
   },
   {
-    "matchId": "mm-el-E2026-210",
-    "title": "Real Madrid vs Olympiacos",
+    "matchId": "espn-401920587",
+    "title": "Butler Bulldogs vs St. John's Red Storm",
+    "league": "NCAA Men's Basketball",
+    "category": "basketball",
+    "date": 1799013600000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Butler Bulldogs",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2086.png",
+        "color": ""
+      },
+      "away": {
+        "name": "St. John's Red Storm",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
+        "color": ""
+      }
+    },
+    "hlsUrl": "https://messi.damitv.st/live-hls/channel/cbb/2027-01-03/sju-btlr/playlist.m3u8?tk=BZd39xrjSC2dxmkD1dWh-g&e=1798931492|Referer=https://ondemand.st",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "mm-el-E2026-203",
+    "title": "Maccabi vs Panathinaikos",
     "league": "EuroLeague",
     "category": "basketball",
-    "date": 1799351100000,
+    "date": 1799342400000,
     "status": "upcoming",
     "teams": {
       "home": {
-        "name": "Real Madrid",
-        "badge": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png"
+        "name": "Maccabi Rapyd Tel Aviv",
+        "badge": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
       },
       "away": {
-        "name": "Olympiacos Piraeus",
-        "badge": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png"
+        "name": "Panathinaikos AKTOR Athens",
+        "badge": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png"
+      }
+    },
+    "hlsUrl": "",
+    "sdUrl": ""
+  },
+  {
+    "matchId": "espn-401922785",
+    "title": "Kansas State Wildcats vs Arizona Wildcats",
+    "league": "NCAA Men's Basketball",
+    "category": "basketball",
+    "date": 1799514000000,
+    "status": "upcoming",
+    "teams": {
+      "home": {
+        "name": "Kansas State Wildcats",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
+        "color": ""
+      },
+      "away": {
+        "name": "Arizona Wildcats",
+        "badge": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+        "color": ""
       }
     },
     "hlsUrl": "",
